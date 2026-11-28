@@ -44,8 +44,8 @@ Dans un petit cabinet, la saison fiscale écrase tout. Usages utiles : relances 
 personnalisées par client, note de fin d'exercice en langage clair pour le dirigeant, réponses aux
 questions récurrentes avec renvoi à la source officielle (BOFiP, Légifrance, Urssaf), préparation
 des rendez-vous de bilan. La facture électronique est un sujet de conseil immédiat pour les petits
-clients : réception obligatoire depuis le 1/09/2026, émission au 1/09/2027 pour les PME et
-microentreprises.
+clients : réception obligatoire depuis le 1er septembre 2026, émission au 1er septembre 2027
+pour les PME et microentreprises.
 
 ## Garde-fous
 

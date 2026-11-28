@@ -40,7 +40,7 @@ Encoder la marque dans le système est la condition d'adoption.
 Le marketing tient en quelques heures par semaine, souvent le soir. Écrire une fois la fiche de
 marque (à qui l'on parle, ce qu'on promet, les mots employés et ceux qu'on évite, trois preuves) et
 la donner à l'assistant à chaque demande : c'est ce qui évite le texte générique. Un contenu par
-semaine décliné sur les canaux utiles plutôt que publier partout. Répondre aux avis Google, qui
+semaine, décliné sur les canaux utiles, plutôt que de publier partout. Répondre aux avis Google, qui
 pèsent sur la recherche locale. Publicité payante et conversion : `oriq-publicite-ads` et
 `oriq-tunnel-de-vente`.
 

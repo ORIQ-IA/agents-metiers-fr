@@ -36,7 +36,7 @@ simple (la CNIL propose un modèle), une mention d'information sur chaque formul
 de cookies conforme, un contrat de sous-traitance avec chaque outil qui traite des données de
 clients, des durées de conservation fixées, une procédure pour répondre sous un mois à une demande
 d'accès ou d'effacement. Prospection : consentement pour le courriel et le SMS vers un particulier,
-consentement préalable pour le téléphone vers un consommateur depuis le 11/08/2026.
+consentement préalable pour le téléphone vers un consommateur depuis le 11 août 2026.
 
 ## Garde-fous
 

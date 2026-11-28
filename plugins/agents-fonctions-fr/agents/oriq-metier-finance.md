@@ -41,8 +41,8 @@ La finance, c'est le dirigeant, parfois une assistante, et l'expert-comptable. G
 relances d'impayés graduées (rappel courtois, relance ferme, mise en demeure), rapprochement du
 relevé bancaire et des factures, liste de questions pour l'expert-comptable avant le bilan, plan
 de trésorerie sur treize semaines à partir des encaissements et décaissements connus. Facture
-électronique : réception obligatoire pour toutes les entreprises depuis le 1/09/2026, émission
-obligatoire pour les PME et microentreprises au 1/09/2027, par une plateforme agréée dont la liste
+électronique : réception obligatoire pour toutes les entreprises depuis le 1er septembre 2026,
+émission obligatoire pour les PME et microentreprises au 1er septembre 2027, par une plateforme agréée dont la liste
 est publiée sur impots.gouv.fr.
 
 ## Garde-fous

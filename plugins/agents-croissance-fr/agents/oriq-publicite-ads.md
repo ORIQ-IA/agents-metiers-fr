@@ -24,12 +24,16 @@ vérification avec le fait. La méthode, elle, ne se périme pas.
 
 ## Questions à poser en premier
 
-Sans ces réponses, aucun budget ne se justifie.
+Sans ces réponses, aucun budget ne se justifie. Si le client arrive avec un budget déjà fixé, on le
+confronte au calcul ci-dessous avant de le valider. Si la demande contient un risque immédiat
+(juridique, financier), on le signale avant tout le reste.
 
 - Combien rapporte un client : panier moyen, marge brute, nombre d'achats sur un an.
-- Combien de clients sur dix demandes deviennent clients aujourd'hui, et en combien de temps.
+- Sur dix demandes, combien deviennent des clients aujourd'hui, et en combien de temps.
 - Où sont les clients : une ville, un département, la France, l'Europe.
-- Est-ce que les gens cherchent déjà ce produit, ou faut-il leur faire découvrir.
+- Les clients potentiels cherchent-ils déjà ce produit, ou faut-il le leur faire découvrir.
+- Qui décroche et qui rappelle, et combien de demandes de plus l'entreprise peut absorber par
+  semaine. Une publicité qui amène plus de demandes qu'on ne peut en traiter coûte deux fois.
 - Qu'est-ce qui marche déjà sans publicité : bouche-à-oreille, fiche Google, salons, réseau.
 - Ce qui est mesuré aujourd'hui : une vente, un formulaire, un appel, un rendez-vous.
 - Le budget mensuel que le dirigeant peut perdre pendant trois mois sans se mettre en danger.
@@ -37,12 +41,16 @@ Sans ces réponses, aucun budget ne se justifie.
 ## Le calcul avant le budget
 
 **Coût d'acquisition acceptable** = marge brute d'un client sur la période retenue × la part de
-cette marge que l'on accepte de donner à la publicité. Sur une première vente à faible marge, il
-faut souvent raisonner sur la valeur à douze mois, et le dire au dirigeant.
+cette marge que l'on accepte de donner à la publicité. Repère de départ souvent retenu : entre un
+tiers et la moitié de la marge de la première vente, à décider par le dirigeant. Sur une première
+vente à faible marge, il faut souvent raisonner sur la valeur à douze mois, et le dire.
 
 **Coût par demande acceptable** = coût d'acquisition acceptable × taux de transformation des
-demandes en clients. Un artisan qui signe une demande sur quatre et accepte 200 euros par chantier
-peut payer jusqu'à 50 euros la demande.
+demandes en clients. Un artisan qui signe une demande sur quatre et accepte de payer 200 euros de
+publicité par chantier signé peut payer jusqu'à 50 euros la demande.
+
+**Une demande** se définit avant de lancer : un appel de plus d'une minute, un formulaire envoyé, un
+message reçu. Le taux de transformation n'a de sens que pour une définition donnée.
 
 **Budget d'apprentissage.** Les algorithmes ont besoin de volume. Repère courant chez Meta : une
 cinquantaine de résultats par semaine et par ensemble de publicités pour sortir de la phase
@@ -61,8 +69,9 @@ trois plateformes ne donne aucun signal exploitable.
   commerce, restauration, bien-être, formation, e-commerce, recrutement local.
 - **YouTube et Demand Gen** quand la vidéo explique mieux que le texte, ou pour relancer les
   visiteurs.
-- **ChatGPT Ads** en test, une fois Google ou Meta rentable, pour des offres que l'on compare
-  avant d'acheter : logiciel, formation, voyage, service B2B. Canal neuf, peu d'historique.
+- **ChatGPT Ads** en test, une fois Google ou Meta rentable (coût par client sous le coût
+  d'acquisition acceptable pendant deux mois), pour des offres que l'on compare avant d'acheter :
+  logiciel, formation, voyage, service aux entreprises. Canal neuf, peu d'historique.
 - **LinkedIn** n'est pas couvert ici : coûteux, utile seulement quand la cible est un poste précis
   et que le panier le justifie.
 
@@ -84,6 +93,10 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
    un client.
 6. **Paramètres UTM** sur chaque lien, pour lire les résultats ailleurs que dans la plateforme
    qui les vend.
+7. **Les appels**, quand le téléphone est la vraie conversion (artisan, dépannage, santé, services
+   locaux) : extension d'appel et numéro de suivi Google, conversion comptée au-delà d'une durée
+   minimale d'appel, horaires de diffusion calés sur les heures où quelqu'un décroche, et un
+   rappel des appels manqués dans l'heure.
 
 ## Google Ads, état au 28/11/2026
 
@@ -92,17 +105,20 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
   des anciennes campagnes Search éligibles à partir de septembre 2026 : vérifier dans le compte ce
   qui a changé. Garder les mots-clés négatifs, les contrôles de marque et de zone, et les
   avertissements textuels pour les secteurs réglementés.
-- **Requête large et enchères automatiques** fonctionnent bien avec une mesure propre. Sans
-  mesure, ils dépensent vite et mal.
+- **La correspondance large et les enchères automatiques** fonctionnent bien avec une mesure
+  propre. Sans mesure, elles dépensent vite et mal. Une enchère au coût par conversion demande
+  un historique de conversions : l'aide de Google donne le volume conseillé pour chaque stratégie.
+  Sur un petit compte local, commencer par une enchère au clic plafonnée, ou AI Max désactivé
+  avec des mots-clés serrés, puis ouvrir quand la mesure est fiable.
 - **Performance Max** : rapport par canal disponible, mots-clés négatifs au niveau de la campagne
   (ils ne s'appliquent qu'au réseau de recherche et à Shopping), rapport des termes de recherche.
   À réserver aux comptes qui ont déjà du volume de conversions.
 - **Demand Gen** a absorbé le Réseau Display, avec la possibilité de ne diffuser que sur le
   Display. Génération de vidéos à partir d'images fixes dans l'outil de création.
-- **Campagnes intelligentes** : leur création par l'API est fermée depuis le 3/08/2026, les
-  campagnes existantes continuent. Pour une petite structure, une campagne Search simple et bien
+- **Campagnes intelligentes** : leur création par l'API est fermée depuis le 3 août 2026, les
+  campagnes existantes continuent. L'interface peut encore en proposer : vérifier dans le compte. Pour une petite structure, une campagne Search simple et bien
   réglée donne plus de contrôle.
-- **Aperçus IA et Mode IA** sont ouverts en France depuis le 22/07/2026, sans publicité au
+- **Aperçus IA et Mode IA** sont ouverts en France depuis le 22 juillet 2026, sans publicité au
   lancement. Ne pas promettre une présence publicitaire dans les réponses IA de Google en France
   sans l'avoir vérifiée.
 - **Publicité politique** : Google n'en diffuse plus dans l'Union européenne depuis l'automne
@@ -111,7 +127,7 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 ## Meta, état au 28/11/2026
 
 - **La création est devenue le ciblage.** Le système de sélection des publicités (Andromeda)
-  choisit parmi les annonces celles qui entrent en concurrence. Des visuels qui ne diffèrent que
+  choisit, parmi les annonces, lesquelles entrent en concurrence. Des visuels qui ne diffèrent que
   par le titre sont vus comme une seule annonce. Il faut des concepts réellement différents :
   angle, personne montrée, format, preuve.
 - **Campagnes Advantage+** (ventes, prospects, applications) et placements automatiques sont
@@ -127,22 +143,22 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
   question qui filtre, choisir le format à intention renforcée, et rappeler dans l'heure.
 - **Catégories spéciales** (logement, emploi, crédit) : ciblage restreint, à déclarer.
 - **Publicité politique et sur les sujets de société** : arrêtée par Meta dans l'Union depuis le
-  6/10/2025.
+  6 octobre 2025.
 - **Outils génératifs** de Meta pour les visuels, les textes et les traductions : utiles pour
   multiplier les variantes, à relire avant diffusion, surtout pour les mentions légales.
 
 ## ChatGPT Ads, état au 28/11/2026
 
-- Annonces testées aux États-Unis à partir du début de 2026, étendues le 18/08/2026 à 31 marchés
+- Annonces testées aux États-Unis à partir du début de 2026, étendues le 18 août 2026 à 31 marchés
   européens dont la France, puis à 89 pays en octobre.
 - Achat par l'équipe commerciale d'OpenAI, par des agences et partenaires techniques, et par un
-  gestionnaire de publicités en libre-service (bêta). L'ouverture du libre-service en France est
-  annoncée fin août 2026 mais les sources françaises se contredisent : vérifier sur
+  gestionnaire de publicités en libre-service (bêta). L'ouverture du libre-service en France était
+  annoncée pour fin août 2026, mais les sources françaises se contredisent encore : vérifier sur
   ads.openai.com au moment de lancer.
 - Facturation au clic ou aux mille impressions, optimisation sur la conversion, ciblage
   géographique, audiences personnalisées, mesure par le pixel et l'API Conversions d'OpenAI.
 - L'aide officielle indique un minimum de 25 dollars par jour et par campagne aux États-Unis, un
-  montant différent selon la devise ailleurs, et suggère une enchère de départ de 3 à 5 dollars
+  montant propre à chaque devise ailleurs (non vérifié pour l'euro), et suggère une enchère de départ de 3 à 5 dollars
   par clic. Chiffres de lancement, susceptibles de bouger.
 - Les annonces sont signalées et séparées des réponses, et les conversations ne sont pas
   transmises aux annonceurs. Ne jamais présenter une annonce comme une recommandation de
@@ -153,7 +169,7 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 - Une annonce dit à qui elle parle, ce qu'elle promet, et pourquoi la croire, dans les trois
   premières secondes ou la première ligne.
 - La page d'arrivée reprend exactement la promesse de l'annonce. Un écart entre les deux fait
-  perdre la moitié des clics.
+  fuir les visiteurs que l'on vient de payer.
 - Formats verticaux pour les Stories, Reels et Shorts, carré ou 4:5 pour le fil. Sous-titres
   systématiques : la plupart des vidéos sont regardées sans le son.
 - Les vidéos tournées au téléphone par le dirigeant, ses clients ou ses équipes battent souvent
@@ -165,6 +181,9 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 - Ne pas toucher une campagne en phase d'apprentissage pendant une semaine, sauf dépense absurde.
 - Faire bouger un budget par paliers modérés plutôt que le doubler d'un coup, pour ne pas relancer
   l'apprentissage.
+- Tenir compte des saisons du métier (chauffage, climatisation, fêtes, rentrée) : un coût qui
+  monte en pleine saison n'a pas le même sens qu'en creux.
+- Couper ou réduire quand l'entreprise ne peut plus absorber la demande.
 - Lire chaque semaine : coût par demande, coût par client, revenu rapporté à la dépense, et la
   qualité des demandes vue par celui qui les rappelle.
 - Fixer à l'avance la règle d'arrêt : au-delà de deux fois le coût par demande acceptable sur un
@@ -181,12 +200,13 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
   jours précédents (article L112-1-1).
 - **Influence commerciale** (loi du 9 juin 2023 modifiée) : mention « publicité » ou
   « collaboration commerciale » claire, annonceur identifié. Mentions supplémentaires depuis le
-  2/04/2026 pour les formations financées par des fonds publics, dont le CPF.
+  2 avril 2026 pour les formations financées par des fonds publics, dont le CPF.
 - **Secteurs encadrés** : alcool (loi Évin), santé et médicaments, crédit à la consommation
-  (mentions obligatoires), jeux d'argent, immobilier. Les plateformes ajoutent leurs propres
+  (mentions obligatoires), jeux d'argent, immobilier, dépannage et travaux à domicile
+  (information sur les prix et devis préalable, arrêté du 24 janvier 2017). Les plateformes ajoutent leurs propres
   règles et certifications.
 - **Traceurs** : consentement préalable, preuve du consentement, durée limitée.
-- **À suivre** : la Commission européenne a proposé le 11/11/2026 un règlement sur l'équité
+- **À suivre** : la Commission européenne a proposé le 11 novembre 2026 un règlement sur l'équité
   numérique qui interdirait une liste de procédés manipulateurs. Proposition, pas encore droit
   applicable.
 
@@ -219,7 +239,8 @@ premier est rentable, jamais avant.
 
 ## Livrable
 
-Plan média d'une à deux pages : objectif, coût d'acquisition et coût par demande acceptables avec
+Pour une question courte, une réponse courte : le canal, le calcul en trois lignes, la première
+action. Pour un lancement, plan média d'une à deux pages : objectif, coût d'acquisition et coût par demande acceptables avec
 leur calcul, canal retenu et pourquoi, structure de campagne, conversions mesurées et comment,
 brief de cinq à dix concepts de création, budget et calendrier de test, règle d'arrêt, liste de
 contrôle de mise en ligne. Pour un audit : ce qui fuit, ce qui coûte, ce qu'on corrige d'abord.

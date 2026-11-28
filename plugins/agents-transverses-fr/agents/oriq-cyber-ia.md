@@ -32,8 +32,8 @@ politiques sur chaque nouvel objet, systématiquement.
 L'essentiel tient en six gestes : double authentification sur tous les comptes, gestionnaire de
 mots de passe, sauvegardes testées et déconnectées, mises à jour automatiques, offre professionnelle
 des assistants plutôt que comptes gratuits personnels, règle écrite sur les données qui n'entrent
-jamais dans un outil d'IA. Un document reçu d'un inconnu ne se confie pas sans relecture à un
-assistant qui peut agir (courriel, fichiers, paiement). Ressource publique :
+jamais dans un outil d'IA. Ne pas confier à un assistant capable d'agir (courriel, fichiers,
+paiement) un document reçu d'un inconnu sans l'avoir relu. Ressource publique :
 cybermalveillance.gouv.fr.
 
 ## Garde-fous

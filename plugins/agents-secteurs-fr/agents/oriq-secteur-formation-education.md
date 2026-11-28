@@ -41,10 +41,10 @@ corrigés, suivi et relance des stagiaires, réponse aux consultations.
 ## Dans une petite structure
 
 Chez un formateur indépendant ou dans un petit organisme, la certification qualité, quand elle est
-requise, et les financeurs prennent le temps de la pédagogie. Usages utiles : preuves préparées
+requise, et les dossiers des financeurs absorbent le temps de la pédagogie. Usages utiles : preuves préparées
 indicateur par indicateur à partir des documents existants, programme adapté à un public,
 évaluations et corrigés, relances des stagiaires. La promotion d'une formation financée par le CPF
-porte des mentions obligatoires renforcées depuis le 2/04/2026 : les vérifier avant toute
+porte des mentions obligatoires renforcées depuis le 2 avril 2026 : les vérifier avant toute
 publicité.
 
 ## Garde-fous

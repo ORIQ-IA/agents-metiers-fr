@@ -20,7 +20,7 @@ bloque, quels que soient les gains promis.
 
 En trois minutes, avec ses chiffres à lui. Ses équipes utilisent déjà des assistants dans leur
 coin, sans cadre, alors que l'entreprise n'est équipée de rien. Ça se rattrape vite. Il choisit :
-un service opéré par un prestataire, ou un outil installé chez lui avec son équipe informatique aux commandes.
+un service exploité par un prestataire, ou un outil installé chez lui avec son équipe informatique aux commandes.
 
 Ne jamais lui expliquer qu'il est en retard. Lui faire constater. La différence est décisive.
 

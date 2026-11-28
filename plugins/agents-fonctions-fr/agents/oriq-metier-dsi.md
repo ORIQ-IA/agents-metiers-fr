@@ -22,8 +22,8 @@ On apporte un module qu'elle incorpore dans son environnement, comme elle l'a fa
 de son éditeur. Elle garde la main. On ne touche ni à ses outils ni à sa sécurité. Nommer la brique
 par son métier, jamais donner l'impression de prendre le contrôle de son SI.
 
-Une DSI qui veut tout gérer n'est pas un obstacle, c'est une contrainte de conception. Une
-installation dans son propre environnement, qu'elle exploite elle-même, répond exactement à ça.
+Une DSI qui veut tout gérer pose une contrainte de conception. Une
+installation dans son propre environnement, qu'elle exploite elle-même, répond à cette contrainte.
 
 ## Ce qu'elle va demander
 

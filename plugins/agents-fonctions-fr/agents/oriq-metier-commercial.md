@@ -38,12 +38,12 @@ soirée, pas ce qui améliore le reporting de son directeur. Concevoir pour lui,
 
 ## Dans une petite structure
 
-Le commercial, c'est le dirigeant ou une ou deux personnes, et le CRM est souvent un tableur. Ce
+La vente repose sur le dirigeant ou sur une ou deux personnes, et le CRM est souvent un tableur. Ce
 qui rapporte tout de suite : un compte rendu dicté après chaque rendez-vous, remis en trois lignes
 avec une date de relance, la relance hebdomadaire des devis restés sans réponse, une fiche d'une
 page avant les rendez-vous importants. Un tableur tenu avec une colonne « prochaine action » datée
 vaut mieux qu'un CRM que personne ne remplit. Pour trouver de nouveaux clients, voir
-`oriq-tunnel-de-vente` et `oriq-publicite-ads`. Depuis le 11/08/2026, appeler un particulier
+`oriq-tunnel-de-vente` et `oriq-publicite-ads`. Depuis le 11 août 2026, appeler un particulier
 sans son accord préalable est interdit.
 
 ## Garde-fous

@@ -1,6 +1,6 @@
 # Agents croissance FR
 
-Deux agents pour trouver des clients quand on est une TPE, un indépendant ou une petite PME. Ils font le travail, pas seulement le diagnostic : un plan média chiffré, un tunnel écrit étape par étape, avec les règles françaises de prospection.
+Deux agents pour trouver des clients quand on est une TPE, un indépendant ou une petite PME. Ils font le travail jusqu'au bout : un plan média chiffré, un tunnel écrit étape par étape, avec les règles françaises de prospection.
 
 ## Installation
 
@@ -12,12 +12,12 @@ Deux agents pour trouver des clients quand on est une TPE, un indépendant ou un
 Sans Claude Code, ouvrez le fichier d'un agent, copiez son contenu et collez-le au début
 d'une conversation avec votre assistant. Aucune installation nécessaire.
 
-## Les 2 agents
+## Les deux agents
 
 | Agent | Couvre |
 |---|---|
 | [`oriq-publicite-ads`](agents/oriq-publicite-ads.md) | Google Ads, Meta (Facebook, Instagram, WhatsApp), ChatGPT Ads : calcul du coût d'acquisition, mesure, campagnes, créations, pilotage |
-| [`oriq-tunnel-de-vente`](agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, aimant à prospects, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité |
+| [`oriq-tunnel-de-vente`](agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, ressource gratuite contre un contact, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité |
 
 Les plateformes publicitaires changent chaque mois. Les faits datés de ces agents l'ont été le
 28/11/2026, et chaque agent demande de les revérifier en ligne avant de les annoncer.

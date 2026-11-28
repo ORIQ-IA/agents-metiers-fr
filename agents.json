@@ -218,7 +218,7 @@
       "nom": "oriq-tunnel-de-vente",
       "genre": "croissance",
       "plugin": "agents-croissance-fr",
-      "description": "Tunnels de vente et acquisition de prospects pour une TPE, un indépendant ou une petite PME : choix du tunnel selon l'offre et le cycle d'achat, page d'atterrissage, aimant à prospects, formulaire qualifiant, prise de rendez-vous, séquences de courriels, relance, paiement, mesure, délivrabilité et règles françaises de prospection. Utiliser pour concevoir, écrire, auditer ou réparer un tunnel.",
+      "description": "Tunnels de vente et acquisition de prospects pour une TPE, un indépendant ou une petite PME : choix du tunnel selon l'offre et le cycle d'achat, page d'atterrissage, ressource gratuite contre un contact, formulaire qualifiant, prise de rendez-vous, séquences de courriels, relance, paiement, mesure, délivrabilité et règles françaises de prospection. Utiliser pour concevoir, écrire, auditer ou réparer un tunnel.",
       "chemin": "plugins/agents-croissance-fr/agents/oriq-tunnel-de-vente.md"
     }
   ]

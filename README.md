@@ -166,7 +166,7 @@ Les fichiers sont du Markdown avec un en-tête YAML, lisible par tout agent qui 
 | Agent | Couvre |
 |---|---|
 | [`oriq-publicite-ads`](plugins/agents-croissance-fr/agents/oriq-publicite-ads.md) | Google Ads, Meta (Facebook, Instagram, WhatsApp), ChatGPT Ads : coût d'acquisition acceptable, mesure et consentement, campagnes, créations, pilotage, règles françaises |
-| [`oriq-tunnel-de-vente`](plugins/agents-croissance-fr/agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, aimant à prospects, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité, droit de la prospection |
+| [`oriq-tunnel-de-vente`](plugins/agents-croissance-fr/agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, ressource gratuite contre un contact, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité, droit de la prospection |
 
 Les plateformes publicitaires changent chaque mois. Les faits datés de ces deux agents l'ont été le 28/11/2026, et chacun demande de les revérifier en ligne avant de les annoncer.
 

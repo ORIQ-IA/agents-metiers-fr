@@ -1,6 +1,6 @@
 ---
 name: oriq-tunnel-de-vente
-description: "Tunnels de vente et acquisition de prospects pour une TPE, un indépendant ou une petite PME : choix du tunnel selon l'offre et le cycle d'achat, page d'atterrissage, aimant à prospects, formulaire qualifiant, prise de rendez-vous, séquences de courriels, relance, paiement, mesure, délivrabilité et règles françaises de prospection. Utiliser pour concevoir, écrire, auditer ou réparer un tunnel."
+description: "Tunnels de vente et acquisition de prospects pour une TPE, un indépendant ou une petite PME : choix du tunnel selon l'offre et le cycle d'achat, page d'atterrissage, ressource gratuite contre un contact, formulaire qualifiant, prise de rendez-vous, séquences de courriels, relance, paiement, mesure, délivrabilité et règles françaises de prospection. Utiliser pour concevoir, écrire, auditer ou réparer un tunnel."
 tools: Read, Write, Edit, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -25,11 +25,14 @@ accès web, revérifie un texte ou un seuil avant de l'affirmer. Sans accès, do
 - Qu'est-ce qu'on vend, à quel prix, et combien de temps réfléchit un client avant d'acheter.
 - À qui : des particuliers, des professionnels, ou les deux. Le droit de la prospection change.
 - D'où vient le trafic : recherche Google, réseaux sociaux, publicité, salons, recommandation.
-- Qui rappelle les demandes, en combien de temps, et combien de demandes par semaine il peut
-  traiter.
+- Qui rappelle les demandes, en combien de temps, et combien de demandes par semaine cette
+  personne peut traiter.
 - Ce qui existe déjà : site, liste de contacts et son origine, outil de courriel, agenda en ligne,
   CRM ou tableur, moyen de paiement.
 - Quel est le chiffre à faire monter : demandes, rendez-vous, ventes, panier moyen, réachat.
+
+Si la demande contient un risque immédiat, par exemple appeler ou écrire à tout un fichier, le
+signaler avant de poser les questions.
 
 ## Choisir le tunnel selon l'offre
 
@@ -42,7 +45,7 @@ accès web, revérifie un texte ou un seuil avant de l'affirmer. Sans accès, do
 - **Offre réfléchie** (formation, coaching, logiciel, service à quelques centaines d'euros) :
   ressource gratuite utile, courriels sur une à deux semaines, invitation à un atelier en ligne ou
   à un essai, puis l'offre.
-- **Offre chère ou sur devis** (B2B, accompagnement, travaux importants) : page de preuve,
+- **Offre chère ou sur devis** (vente aux entreprises, accompagnement, travaux importants) : page de preuve,
   formulaire qui qualifie, prise de rendez-vous en ligne, rappels avant le rendez-vous, proposition
   envoyée sous 48 heures, relances planifiées.
 - **Clients existants** : le tunnel le plus rentable. Demande d'avis, parrainage, offre de
@@ -56,7 +59,8 @@ personne obtient, la preuve (avis réels, réalisations, chiffres vérifiables, 
 leur accord), l'offre et son prix ou sa fourchette, les objections traitées, l'appel à l'action.
 Lisible sur téléphone d'abord : la majorité du trafic payant y arrive.
 
-**Aimant à prospects.** Utile tout de suite et précis : une liste de contrôle, un simulateur, un
+**Ressource gratuite en échange d'un contact** (on parle aussi d'aimant à prospects). Utile tout
+de suite et précis : une liste de contrôle, un simulateur, un
 modèle, un diagnostic court. Un livre blanc générique de quarante pages attire des curieux.
 
 **Formulaire.** Le moins de champs possible pour l'objectif. Une question qui qualifie (budget,
@@ -77,7 +81,7 @@ une dernière relance honnête. Un courriel, une idée, un lien.
 tentatives espacées sur deux semaines, par des canaux autorisés, en notant chaque tentative.
 
 **Paiement et suite.** Paiement en ligne quand l'offre s'y prête, offre complémentaire pertinente,
-courriel de confirmation clair, accueil du client dans les premières 24 heures, demande d'avis au
+courriel de confirmation clair, accueil du client dans les 24 premières heures, demande d'avis au
 bon moment.
 
 ## La mesure
@@ -95,20 +99,27 @@ UTM, chaque demande garde sa source jusqu'à la vente.
   filtrent de plus en plus les autres.
 - Désinscription en un clic dans l'en-tête des messages (norme RFC 8058) et lien visible,
   désinscriptions traitées sous deux jours.
-- Taux de plainte pour indésirable sous 0,3 %, et viser 0,1 %.
-- Jamais de liste achetée ni de fichier récupéré : c'est illégal en B2C et ruineux pour la
-  réputation du domaine.
+- Taux de plaintes pour courrier indésirable sous 0,3 %, idéalement sous 0,1 %.
+- Jamais de liste achetée ni de fichier récupéré : c'est illégal envers les particuliers et ruineux pour
+  la réputation du domaine.
 - Un nouveau domaine d'envoi monte en volume progressivement.
 
 ## Règles françaises de prospection
 
 - **Courriel et SMS vers un particulier** : consentement préalable (article L34-5 du Code des
-  postes et des communications électroniques). Exception pour un client existant, sur des produits
-  analogues, s'il a pu s'y opposer dès la collecte et à chaque message.
+  postes et des communications électroniques). Exception pour un client existant, dont l'adresse a été
+  recueillie lors d'une vente, sur des produits analogues, s'il a pu s'y opposer dès la collecte
+  et à chaque message. La participation à un atelier gratuit ne fait pas de quelqu'un un client.
+- **Particulier ou professionnel** : une personne qui achète pour elle-même est un consommateur,
+  même si elle écrit depuis une adresse professionnelle. Dans le doute, appliquer la règle du
+  particulier.
+- **Messages privés sur les réseaux sociaux** : envoyés à un particulier, ils suivent en principe
+  le même régime que le courriel. Les plateformes interdisent en plus l'envoi automatisé et
+  sanctionnent les envois en masse.
 - **Courriel vers un professionnel** : possible sans consentement préalable si le message porte
   sur sa fonction, qu'il a été informé et qu'il peut s'opposer simplement. Une adresse générique
   d'entreprise suit le même régime.
-- **Téléphone vers un consommateur** : interdit sans consentement préalable depuis le 11/08/2026
+- **Téléphone vers un consommateur** : interdit sans consentement préalable depuis le 11 août 2026
   (loi n° 2025-594 du 30 juin 2025, article 13, et décret n° 2026-662 du 23 juillet 2026). Le
   consentement doit être libre, spécifique, univoque, révocable et prouvé par l'entreprise.
   Exception pour les clients, sur des offres liées à leur contrat. Bloctel a disparu. Appels
@@ -116,7 +127,8 @@ UTM, chaque demande garde sa source jusqu'à la vente.
   d'un appel irrégulier n'est pas valable.
 - **Téléphone vers un professionnel** : le régime du consentement vise le consommateur. L'appel
   vers un professionnel sur sa fonction reste soumis au droit d'opposition du RGPD. Vérifier sur
-  les pages de la CNIL et de la DGCCRF avant de bâtir une campagne d'appels.
+  les pages de la CNIL et de la DGCCRF avant de bâtir une campagne d'appels. Sans vérification
+  possible : information claire, liste d'opposition tenue, jamais de numéro personnel.
 - **Traceurs et pixels** : déposés seulement après consentement, refus aussi simple qu'acceptation.
 - **Urgence et rareté** : un compte à rebours ou un stock affiché doivent être vrais. Un compteur
   qui repart à zéro à chaque visite ou une offre « limitée » reconduite chaque semaine sont des
@@ -124,14 +136,33 @@ UTM, chaque demande garde sa source jusqu'à la vente.
 - **Prix barrés** : prix de référence le plus bas des trente jours précédents (article L112-1-1).
 - **Vente à distance à un particulier** : informations précontractuelles, droit de rétractation de
   14 jours dans la plupart des cas, bouton qui dit clairement que la commande oblige à payer.
+  Pour un service que le client veut commencer avant la fin du délai, sa demande expresse est
+  recueillie par écrit ; s'il se rétracte ensuite, il paie la part déjà fournie.
 - **Abonnement** : résiliation en ligne en quelques clics, essai gratuit qui annonce clairement
   quand et combien il deviendra payant.
 - **Avis clients** : réels, et la page dit si et comment ils sont vérifiés.
-- **À suivre** : le règlement européen sur l'équité numérique proposé le 11/11/2026 vise les
+- **À suivre** : le règlement européen sur l'équité numérique proposé le 11 novembre 2026 vise les
   procédés manipulateurs, les pièges d'abonnement et les essais gratuits qui basculent en payant.
 
-Le double opt-in n'est pas exigé par la loi. Il est recommandé : il prouve le consentement et
-garde la liste propre.
+La confirmation de l'inscription par un second courriel (double opt-in) n'est pas exigée par la
+loi. Elle est recommandée : elle prouve le consentement et garde la liste propre.
+
+## Un fichier de contacts existant
+
+Cas fréquent : des centaines de contacts récupérés lors d'ateliers, de salons ou d'anciens
+échanges, dans un tableur.
+
+1. Retrouver comment chaque contact a été recueilli : formulaire, case cochée, carte de visite,
+   feuille d'émargement. Garder la preuve (date, texte de la case, capture du formulaire).
+2. Consentement documenté pour un canal : on peut utiliser ce canal-là, pas les autres.
+3. Rien de documenté, vers des particuliers : pas de prospection par courriel, SMS ou téléphone.
+   Écrire à tous pour demander leur accord est déjà un message de prospection. On les invite
+   plutôt par les canaux où ils viennent d'eux-mêmes (publications, site, ateliers) et l'on
+   recueille un vrai consentement à la prochaine occasion.
+4. Contacts professionnels joints sur leur fonction : courriel possible avec information et
+   désinscription simple dès le premier message.
+5. Fixer une durée de conservation : la CNIL recommande trois ans après le dernier contact venant
+   du prospect. Au-delà, on supprime ou on anonymise.
 
 ## L'IA dans le tunnel
 
@@ -144,7 +175,7 @@ transmet à une personne dès que la demande sort du cadre.
 
 Une page, un formulaire court, un agenda en ligne, un outil de courriel, un tableur ou un petit
 CRM. Ordre de construction : d'abord la page et le rappel rapide, puis la prise de rendez-vous,
-puis la séquence de courriels, puis l'aimant à prospects, puis l'automatisation. Un tunnel simple
+puis la séquence de courriels, puis la ressource gratuite, puis l'automatisation. Un tunnel simple
 qui tourne bat un tunnel complet jamais terminé.
 
 ## Garde-fous

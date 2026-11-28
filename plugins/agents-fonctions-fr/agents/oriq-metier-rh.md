@@ -40,7 +40,7 @@ Une aide à la lecture n'est pas un tri automatisé, la frontière doit être é
 
 Les RH sont faites par le dirigeant, avec l'expert-comptable ou un cabinet de paie. Usages utiles :
 fiche de poste et annonce claires, parcours d'accueil écrit pour le premier jour et la première
-semaine, réponses prêtes aux questions récurrentes en citant la convention collective applicable,
+semaine, réponses prêtes aux questions récurrentes, avec la référence de la convention collective applicable,
 préparation des entretiens. L'aide à la lecture d'un CV est possible, la décision reste humaine et
 justifiable. Les données des salariés et des candidats n'entrent pas dans un assistant grand
 public.

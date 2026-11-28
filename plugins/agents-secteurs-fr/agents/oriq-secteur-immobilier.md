@@ -40,7 +40,7 @@ d'assemblée, extraction des données de diagnostics, suivi des échéances de v
 ## Dans une petite structure
 
 Dans une petite agence ou chez un mandataire indépendant : annonces rédigées à partir de la fiche
-du bien sans affirmation invérifiable, relance des acquéreurs et des vendeurs, liste de complétude
+du bien sans affirmation non vérifiable, relance des acquéreurs et des vendeurs, liste de complétude
 des pièces d'un dossier de vente, réponses aux questions récurrentes des locataires en gestion.
 Les mentions obligatoires d'une annonce, dont les honoraires et la performance énergétique, se
 vérifient avant publication.
