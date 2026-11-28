@@ -10,6 +10,7 @@
 # Usage :
 #   ./install.sh                 tous les agents
 #   ./install.sh secteurs        seulement les 12 agents sectoriels
+#   ./install.sh croissance      seulement les 2 agents de croissance (publicite, tunnels)
 #   ./install.sh fonctions transverses   plusieurs groupes
 #   FORCE=1 ./install.sh         ecrase les fichiers existants
 set -euo pipefail
@@ -18,7 +19,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DEST="${CLAUDE_AGENTS_DIR:-$HOME/.claude/agents}"
 
 if [ "$#" -eq 0 ]; then
-  groupes=(secteurs fonctions transverses)
+  groupes=(secteurs fonctions transverses croissance)
 else
   groupes=("$@")
 fi
@@ -26,7 +27,7 @@ fi
 dirs=()
 for g in "${groupes[@]}"; do
   d="$ROOT/plugins/agents-$g-fr/agents"
-  [ -d "$d" ] || { echo "Groupe inconnu : $g (attendu : secteurs, fonctions, transverses)" >&2; exit 1; }
+  [ -d "$d" ] || { echo "Groupe inconnu : $g (attendu : secteurs, fonctions, transverses, croissance)" >&2; exit 1; }
   dirs+=("$d")
 done
 

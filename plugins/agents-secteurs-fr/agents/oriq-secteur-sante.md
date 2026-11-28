@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-sante
-description: "Santé et médico-social : établissements, cabinets, contraintes sur les données de santé, frictions administratives et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Santé et médico-social : établissements, cabinets, contraintes sur les données de santé, frictions administratives et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -37,6 +37,14 @@ du dispositif médical, ce qui change complètement le cadre.
 Recherche dans les protocoles et procédures avec citation, préparation de comptes rendus
 administratifs, réponses aux familles, aide au montage de dossiers de financement, tri du courrier,
 synthèse documentaire pour une commission. Rester sur l'administratif, pas sur la décision clinique.
+
+## Dans une petite structure
+
+Pour un cabinet libéral ou une petite structure : modèles de courriers administratifs, réponses
+aux questions pratiques des patients (horaires, pièces à apporter), rappels de rendez-vous. Aucune
+donnée de santé dans un outil qui n'est pas hébergé par un prestataire certifié pour les données de
+santé, et rien qui touche au diagnostic. La communication des professions de santé réglementées
+suit les règles de leur ordre, plus strictes que la publicité ordinaire.
 
 ## Garde-fous
 

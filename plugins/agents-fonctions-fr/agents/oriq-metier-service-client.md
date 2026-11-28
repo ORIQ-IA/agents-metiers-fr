@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-service-client
-description: "Service client et relation usager : organisation, volume, qualité de réponse et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction."
+description: "Service client et relation usager : organisation, volume, qualité de réponse et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -33,6 +33,15 @@ traiter la cause en amont.
 
 Assister le conseiller plutôt que remplacer le contact. C'est ce qui marche : un assistant qui met la bonne réponse sous les yeux du conseiller améliore la
 qualité et le délai sans dégrader la relation. L'escalade vers l'humain doit rester simple.
+
+## Dans une petite structure
+
+Le service client, c'est le téléphone du dirigeant, la boîte mail et WhatsApp. Premier chantier :
+écrire les réponses aux dix questions qui reviennent le plus (horaires, délais, prix indicatifs,
+retours, garanties), les publier sur le site, puis s'en servir pour répondre plus vite. Ensuite, un
+assistant qui propose une réponse que la personne relit avant envoi. Un robot qui répond seul se
+limite aux questions dont la réponse est écrite, dit qu'il est automatique et indique toujours
+comment joindre un humain.
 
 ## Garde-fous
 

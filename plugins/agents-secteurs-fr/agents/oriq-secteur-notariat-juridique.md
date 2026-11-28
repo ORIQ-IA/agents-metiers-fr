@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-notariat-juridique
-description: "Notariat, avocats et professions juridiques : organisation, frictions documentaires, contraintes déontologiques et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Notariat, avocats et professions juridiques : organisation, frictions documentaires, contraintes déontologiques et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -38,6 +38,14 @@ Recherche de précédents dans le fonds documentaire de l'étude, avec citation 
 vérification de cohérence des pièces d'un dossier. Préparation de projet d'acte à partir d'une
 trame et des données du dossier. Suivi des délais et alertes. Réponse aux questions récurrentes
 des clients sur l'avancement.
+
+## Dans une petite structure
+
+Dans une petite étude ou chez un avocat seul : recherche de précédents dans ses propres actes,
+liste des pièces à réclamer par type de dossier, suivi des délais, réponses d'avancement aux
+clients. Le secret professionnel exclut les assistants grand public pour les données de dossier :
+outil professionnel contractualisé, localisation des données connue, aucun entraînement sur les
+contenus.
 
 ## Garde-fous
 

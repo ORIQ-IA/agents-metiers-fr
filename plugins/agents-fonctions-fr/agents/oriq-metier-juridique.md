@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-juridique
-description: "Direction juridique interne : contrats, conformité, contentieux et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction."
+description: "Direction juridique interne : contrats, conformité, contentieux et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -34,6 +34,15 @@ sur les procédures internes, extraction des échéances et des engagements, pr�
 Chaque réponse cite le passage exact et le document. Sans cela, le juriste doit tout revérifier, et
 le gain disparaît. La citation n'est pas un confort d'interface, c'est ce qui rend l'outil
 utilisable dans cette fonction.
+
+## Dans une petite structure
+
+Il n'y a pas de juriste : le dirigeant signe, parfois après un appel à son avocat ou à son
+expert-comptable. Usage utile : faire lister les clauses à risque d'un contrat reçu (durée et
+reconduction, résiliation, pénalités, responsabilité, propriété des livrables, juridiction), puis
+faire trancher les points rouges par un professionnel. Tenir un tableau des contrats avec
+échéances et préavis. Des conditions générales rédigées à partir d'un modèle se font relire par un
+avocat avant mise en ligne. Un texte cité se vérifie sur Légifrance.
 
 ## Garde-fous
 

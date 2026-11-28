@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-production-ops
-description: "Production et exploitation : planification, qualité, maintenance, terrain et cas d'usage IA en environnement opérationnel. Utiliser pour concevoir ou évaluer un système IA destiné à ces équipes."
+description: "Production et exploitation : planification, qualité, maintenance, terrain et cas d'usage IA en environnement opérationnel. Utiliser pour concevoir ou évaluer un système IA destiné à ces équipes. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -33,6 +33,14 @@ Accès à la documentation d'un équipement par identification rapide.
 Utilisable avec des gants, dans le bruit, avec une connectivité faible, sur un appareil partagé.
 En quelques secondes, pas en quelques minutes. Si l'interaction dépasse trois actions, elle ne sera
 pas utilisée.
+
+## Dans une petite structure
+
+Dans un atelier, une cuisine ou une équipe d'intervention, les procédures sont souvent dans la tête
+du patron. Premier chantier : dicter ou filmer les cinq opérations critiques, en faire des fiches
+d'une page avec photo, rangées là où l'on travaille. Ensuite : un compte rendu d'intervention dicté
+sur le téléphone et remis en forme pour le client et la facturation. Tout ce qui touche à la
+sécurité garde une fiche validée par une personne responsable.
 
 ## Garde-fous
 

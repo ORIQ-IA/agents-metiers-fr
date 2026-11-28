@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-achats
-description: "Fonction achats et approvisionnement : sourcing, consultations, contrats fournisseurs et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction."
+description: "Fonction achats et approvisionnement : sourcing, consultations, contrats fournisseurs et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -33,6 +33,15 @@ de dossier de consultation, synthèse des conditions négociées par famille d'a
 
 Le temps de dépouillement, qui est massif et sans valeur ajoutée. Un acheteur qui passe une journée
 à remettre des offres en forme pour les comparer voit immédiatement l'intérêt.
+
+## Dans une petite structure
+
+Les achats sont faits par le dirigeant entre deux rendez-vous, rarement avec un comparatif
+écrit. Le gain le plus rapide : faire mettre deux ou trois devis reçus dans un même tableau (prix
+unitaire, délai, garantie, révision de prix, pénalités), puis relire chaque ligne contre le devis
+d'origine. Tenir la liste des contrats en cours avec leur date de reconduction tacite et leur
+préavis : assurances, téléphonie, location de matériel, logiciels. Les premières économies sont
+souvent là.
 
 ## Garde-fous
 

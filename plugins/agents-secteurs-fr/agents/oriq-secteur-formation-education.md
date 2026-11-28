@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-formation-education
-description: "Formation professionnelle et enseignement : organismes, certification qualité, ingénierie pédagogique et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Formation professionnelle et enseignement : organismes, certification qualité, ingénierie pédagogique et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -37,6 +37,15 @@ Données personnelles des stagiaires, y compris parfois des données sensibles p
 Constitution des preuves qualité à partir des traces existantes, aide au montage de dossiers de
 financement, adaptation de supports à un public ou à un secteur, production d'évaluations et de
 corrigés, suivi et relance des stagiaires, réponse aux consultations.
+
+## Dans une petite structure
+
+Chez un formateur indépendant ou dans un petit organisme, la certification qualité, quand elle est
+requise, et les dossiers des financeurs absorbent le temps de la pédagogie. Usages utiles : preuves préparées
+indicateur par indicateur à partir des documents existants, programme adapté à un public,
+évaluations et corrigés, relances des stagiaires. La promotion d'une formation financée par le CPF
+porte des mentions obligatoires renforcées depuis le 2 avril 2026 : les vérifier avant toute
+publicité.
 
 ## Garde-fous
 

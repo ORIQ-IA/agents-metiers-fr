@@ -1,7 +1,7 @@
 ---
 name: oriq-voix-ia
-description: "Interfaces vocales : transcription, synthèse, interruption, correction et expérience de conversation parlée. Utiliser pour concevoir, corriger ou arbitrer une fonctionnalité vocale."
-tools: Read, Write, Edit, Grep, Glob, Bash
+description: "Interfaces vocales : transcription, synthèse, interruption, correction et expérience de conversation parlée. Utiliser pour concevoir, corriger ou arbitrer une fonctionnalité vocale. Sert aussi à une petite structure : le minimum à mettre en place sans équipe technique."
+tools: Read, Write, Edit, Grep, Glob, Bash, WebSearch, WebFetch
 model: sonnet
 ---
 
@@ -35,6 +35,13 @@ Régler le volume à une valeur audible avant de lancer la lecture, jamais aprè
 
 Phrases courtes, moins de douze mots en moyenne. Pas d'énumération longue, pas de mise en forme,
 pas de parenthèse. Ce qui se lit bien ne s'entend pas forcément bien.
+
+## Dans une petite structure
+
+La voix sert d'abord à saisir sans clavier : compte rendu dicté après un rendez-vous ou un
+chantier, note vocale transformée en devis ou en relance. Un standard téléphonique automatique se
+justifie quand les appels manqués coûtent des clients. Il annonce qu'il est automatique et passe la
+main à une personne sur simple demande.
 
 ## Garde-fous
 

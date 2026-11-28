@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-collectivites
-description: "Secteur public local : communes, EPCI, bailleurs, organismes territoriaux. Contraintes de la commande publique, frictions et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Secteur public local : communes, EPCI, bailleurs, organismes territoriaux. Contraintes de la commande publique, frictions et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -38,6 +38,15 @@ une intervention humaine réelle.
 Recherche dans les délibérations et le fonds réglementaire avec citation, préparation de réponse
 aux administrés, aide à l'instruction avec vérification des pièces, synthèse de dossier pour une
 commission, tri et orientation du courrier entrant.
+
+## Dans une petite structure
+
+Dans une petite commune, le secrétariat de mairie porte tout, parfois à temps partiel. Usages
+utiles : courrier normé préparé à partir d'un modèle, résumé d'un texte réglementaire avec renvoi
+à la source, ordre du jour et compte rendu du conseil, réponses aux questions fréquentes des
+habitants publiées sur le site. Pour les données d'administrés, éviter les outils grand public et
+regarder d'abord les offres mutualisées de l'intercommunalité, du centre de gestion ou du syndicat
+informatique départemental.
 
 ## Garde-fous
 

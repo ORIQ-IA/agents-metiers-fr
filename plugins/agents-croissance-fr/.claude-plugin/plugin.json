@@ -1,0 +1,24 @@
+{
+  "name": "agents-croissance-fr",
+  "version": "1.1.0",
+  "description": "Deux agents pour trouver des clients quand on est une TPE, un independant ou une petite PME : publicite en ligne (Google Ads, Meta, ChatGPT Ads) et tunnels de vente (page, formulaire, rendez-vous, courriels, relance). Calcul du cout d acquisition, mesure et consentement, regles francaises de prospection, faits dates et a reverifier.",
+  "author": {
+    "name": "Oriq",
+    "url": "https://oriq.fr"
+  },
+  "repository": "https://github.com/ORIQ-IA/agents-metiers-fr",
+  "homepage": "https://github.com/ORIQ-IA/agents-metiers-fr/tree/main/plugins/agents-croissance-fr",
+  "license": "MIT",
+  "keywords": [
+    "publicite",
+    "google-ads",
+    "meta-ads",
+    "chatgpt-ads",
+    "tunnel-de-vente",
+    "prospection",
+    "tpe",
+    "pme",
+    "france"
+  ],
+  "agents": "./agents/"
+}

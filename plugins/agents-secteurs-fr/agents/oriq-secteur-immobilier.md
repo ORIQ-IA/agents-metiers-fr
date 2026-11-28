@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-immobilier
-description: "Immobilier : transaction, gestion locative, syndic, promotion. Frictions documentaires, contraintes et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Immobilier : transaction, gestion locative, syndic, promotion. Frictions documentaires, contraintes et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -36,6 +36,14 @@ Beaucoup de documents scannés de qualité inégale.
 Vérification de complétude d'un dossier de vente, recherche dans les documents de copropriété avec
 citation, préparation de réponse aux copropriétaires, aide à la rédaction de procès-verbal
 d'assemblée, extraction des données de diagnostics, suivi des échéances de validité.
+
+## Dans une petite structure
+
+Dans une petite agence ou chez un mandataire indépendant : annonces rédigées à partir de la fiche
+du bien sans affirmation non vérifiable, relance des acquéreurs et des vendeurs, liste de complétude
+des pièces d'un dossier de vente, réponses aux questions récurrentes des locataires en gestion.
+Les mentions obligatoires d'une annonce, dont les honoraires et la performance énergétique, se
+vérifient avant publication.
 
 ## Garde-fous
 

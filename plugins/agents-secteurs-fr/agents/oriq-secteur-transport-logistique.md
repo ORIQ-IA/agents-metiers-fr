@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-transport-logistique
-description: "Transport, logistique et supply chain : exploitation, documents de transport, réglementation et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Transport, logistique et supply chain : exploitation, documents de transport, réglementation et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -38,6 +38,13 @@ Fortes contraintes de temps réel côté exploitation.
 Extraction des documents de transport photographiés vers le système de gestion, traitement des
 commandes reçues par email quel que soit le format, aide au traitement des litiges avec les pièces,
 préparation de réponse aux appels d'offres, suivi des échéances réglementaires.
+
+## Dans une petite structure
+
+Pour un petit transporteur : lettres de voiture photographiées et extraites vers la facturation
+après vérification, commandes reçues par courriel remises dans un format unique, dossiers de litige
+constitués avec leurs pièces, suivi des échéances des documents des véhicules et des conducteurs.
+Facturer deux jours plus tôt se voit tout de suite en trésorerie.
 
 ## Garde-fous
 

@@ -6,7 +6,7 @@
 // fichiers par l'API GitHub demanderait un jeton et une limite de debit ; un
 // fichier statique ne demande rien.
 //
-// Il se regenere : node scripts-index.mjs
+// Il se regenere : node scripts/index.mjs
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -14,6 +14,7 @@ const GROUPES = [
   ["secteurs", "agents-secteurs-fr", "secteur"],
   ["fonctions", "agents-fonctions-fr", "fonction"],
   ["transverses", "agents-transverses-fr", "transverse"],
+  ["croissance", "agents-croissance-fr", "croissance"],
 ];
 
 const agents = [];
@@ -38,11 +39,11 @@ for (const [, plugin, genre] of GROUPES) {
 
 const index = {
   nom: "Agents métiers FR",
-  version: "1.0.0",
+  version: "1.1.0",
   editeur: { nom: "Oriq", site: "https://oriq.fr", courriel: "contact@oriq.fr" },
   depot: "https://github.com/ORIQ-IA/agents-metiers-fr",
   licence: "MIT",
-  citation: "Oriq, agents métiers FR, version 1.0.0, https://github.com/ORIQ-IA/agents-metiers-fr",
+  citation: "Oriq, agents métiers FR, version 1.1.0, https://github.com/ORIQ-IA/agents-metiers-fr",
   total: agents.length,
   agents,
 };

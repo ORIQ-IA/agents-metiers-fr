@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-finance
-description: "Finance et comptabilité : clôture, contrôle de gestion, facturation, recouvrement et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction."
+description: "Finance et comptabilité : clôture, contrôle de gestion, facturation, recouvrement et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -34,6 +34,22 @@ sur les procédures.
 Le taux d'exactitude démontré sur leurs propres pièces, pas sur un échantillon fabriqué. Un
 directeur financier accepte un outil qui signale ce dont il n'est pas sûr plutôt qu'un outil qui
 répond toujours. Le refus explicite est ici une qualité, pas un défaut.
+
+## Dans une petite structure
+
+La finance, c'est le dirigeant, parfois une assistante, et l'expert-comptable. Gains rapides :
+relances d'impayés graduées (rappel courtois, relance ferme, mise en demeure), rapprochement du
+relevé bancaire et des factures, liste de questions pour l'expert-comptable avant le bilan, plan
+de trésorerie sur treize semaines à partir des encaissements et décaissements connus. Facture
+électronique : réception obligatoire pour toutes les entreprises depuis le 1er septembre 2026,
+émission obligatoire pour les PME et microentreprises au 1er septembre 2027, par une plateforme agréée dont la liste
+est publiée sur impots.gouv.fr.
+
+Repères de recouvrement entre professionnels, à faire confirmer par l'expert-comptable : délai de
+paiement de 60 jours après la date de facture, ou 45 jours fin de mois, sauf règles propres au
+secteur ; pénalités de retard et indemnité forfaitaire de 40 euros par facture, à faire figurer sur
+les factures ; injonction de payer possible sans avocat. Sans séparation des tâches possible à deux
+ou trois personnes, une relecture par l'expert-comptable à échéance fixe en tient lieu.
 
 ## Garde-fous
 

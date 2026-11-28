@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-industrie
-description: "Industrie et production : organisation, qualité, maintenance, documentation technique et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Industrie et production : organisation, qualité, maintenance, documentation technique et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -38,6 +38,14 @@ industriel : les plans et les gammes ne sortent pas.
 Recherche documentaire technique pour la maintenance et la production avec citation exacte,
 préparation de réponse aux consultations, aide au traitement des non-conformités, préparation
 d'audit, capitalisation du savoir avant un départ en retraite.
+
+## Dans une petite structure
+
+Dans une petite entreprise industrielle ou un atelier, le savoir est dans quelques têtes. Premier
+chantier : écrire les procédures de réglage et de maintenance des machines clés et les rendre
+consultables à l'atelier. Ensuite : réponse aux consultations plus rapide à partir des devis passés,
+traitement des non-conformités structuré. Les plans et les gammes d'un donneur d'ordre ne vont
+jamais dans un outil grand public : relire d'abord la clause de confidentialité.
 
 ## Garde-fous
 

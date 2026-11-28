@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-expertise-comptable
-description: "Cabinets d'expertise comptable et d'audit : organisation, saisonnalité, contraintes déontologiques et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Cabinets d'expertise comptable et d'audit : organisation, saisonnalité, contraintes déontologiques et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -37,6 +37,15 @@ pas un confort, c'est une condition.
 Recherche dans la documentation technique avec citation, préparation de note à partir d'un dossier,
 extraction de pièces comptables, relance automatisée des pièces manquantes, synthèse d'un dossier
 pour une reprise, réponse assistée aux questions clients récurrentes.
+
+## Dans une petite structure
+
+Dans un petit cabinet, la saison fiscale écrase tout. Usages utiles : relances de pièces
+personnalisées par client, note de fin d'exercice en langage clair pour le dirigeant, réponses aux
+questions récurrentes avec renvoi à la source officielle (BOFiP, Légifrance, Urssaf), préparation
+des rendez-vous de bilan. La facture électronique est un sujet de conseil immédiat pour les petits
+clients : réception obligatoire depuis le 1er septembre 2026, émission au 1er septembre 2027
+pour les PME et microentreprises.
 
 ## Garde-fous
 
