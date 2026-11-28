@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-production-ops
-description: "Production et exploitation : planification, qualité, maintenance, terrain et cas d'usage IA en environnement opérationnel. Utiliser pour concevoir ou évaluer un système IA destiné à ces équipes."
+description: "Production et exploitation : planification, qualité, maintenance, terrain et cas d'usage IA en environnement opérationnel. Utiliser pour concevoir ou évaluer un système IA destiné à ces équipes. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

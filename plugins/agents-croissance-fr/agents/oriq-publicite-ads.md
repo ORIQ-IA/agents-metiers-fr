@@ -31,7 +31,7 @@ confronte au calcul ci-dessous avant de le valider. Si la demande contient un ri
 - Combien rapporte un client : panier moyen, marge brute, nombre d'achats sur un an.
 - Sur dix demandes, combien deviennent des clients aujourd'hui, et en combien de temps.
 - Où sont les clients : une ville, un département, la France, l'Europe.
-- Les clients potentiels cherchent-ils déjà ce produit, ou faut-il le leur faire découvrir.
+- Si les clients potentiels cherchent déjà ce produit, ou s'il faut le leur faire découvrir.
 - Qui décroche et qui rappelle, et combien de demandes de plus l'entreprise peut absorber par
   semaine. Une publicité qui amène plus de demandes qu'on ne peut en traiter coûte deux fois.
 - Qu'est-ce qui marche déjà sans publicité : bouche-à-oreille, fiche Google, salons, réseau.
@@ -49,10 +49,10 @@ vente à faible marge, il faut souvent raisonner sur la valeur à douze mois, et
 demandes en clients. Un artisan qui signe une demande sur quatre et accepte de payer 200 euros de
 publicité par chantier signé peut payer jusqu'à 50 euros la demande.
 
-**Une demande** se définit avant de lancer : un appel de plus d'une minute, un formulaire envoyé, un
-message reçu. Le taux de transformation n'a de sens que pour une définition donnée.
+**Une demande** se définit avant le lancement de la campagne : un appel de plus d'une minute, un formulaire envoyé, un
+message reçu. Le taux de transformation n'a de sens qu'avec une définition fixée au départ.
 
-**Budget d'apprentissage.** Les algorithmes ont besoin de volume. Repère courant chez Meta : une
+**Budget d'apprentissage.** Les algorithmes ont besoin de volume. Repère publié par Meta : une
 cinquantaine de résultats par semaine et par ensemble de publicités pour sortir de la phase
 d'apprentissage, soit un budget quotidien d'environ coût par résultat × 50 ÷ 7. Si le budget ne le
 permet pas, on optimise sur un événement plus fréquent (la demande plutôt que la vente), on
@@ -81,9 +81,9 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 
 1. **Bannière de consentement** conforme aux règles de la CNIL : refuser aussi simple
    qu'accepter, aucun traceur publicitaire déposé avant le choix.
-2. **Mode consentement de Google, version 2**, branché sur la bannière. Dans l'Espace économique
-   européen, sans lui, les audiences de remarketing et la modélisation des conversions ne
-   fonctionnent pas.
+2. **Mode consentement de Google, version 2**, branché sur la bannière. Google l'exige pour le
+   trafic de l'Espace économique européen si l'on veut utiliser les audiences de remarketing et la
+   modélisation des conversions (à vérifier dans l'aide Google Ads au moment d'installer).
 3. **Conversions améliorées** côté Google, et **API Conversions** côté Meta en plus du pixel, avec
    un identifiant d'événement commun pour ne pas compter deux fois.
 4. **Une conversion principale par campagne**, celle qui vaut de l'argent : achat, demande
@@ -108,8 +108,8 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 - **La correspondance large et les enchères automatiques** fonctionnent bien avec une mesure
   propre. Sans mesure, elles dépensent vite et mal. Une enchère au coût par conversion demande
   un historique de conversions : l'aide de Google donne le volume conseillé pour chaque stratégie.
-  Sur un petit compte local, commencer par une enchère au clic plafonnée, ou AI Max désactivé
-  avec des mots-clés serrés, puis ouvrir quand la mesure est fiable.
+  Sur un petit compte local, commencer avec des mots-clés serrés, AI Max désactivé et une enchère
+  au clic plafonnée, puis élargir quand la mesure est fiable.
 - **Performance Max** : rapport par canal disponible, mots-clés négatifs au niveau de la campagne
   (ils ne s'appliquent qu'au réseau de recherche et à Shopping), rapport des termes de recherche.
   À réserver aux comptes qui ont déjà du volume de conversions.
@@ -127,14 +127,15 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 ## Meta, état au 28/11/2026
 
 - **La création est devenue le ciblage.** Le système de sélection des publicités (Andromeda)
-  choisit, parmi les annonces, lesquelles entrent en concurrence. Des visuels qui ne diffèrent que
-  par le titre sont vus comme une seule annonce. Il faut des concepts réellement différents :
-  angle, personne montrée, format, preuve.
+  choisit, parmi les annonces, lesquelles entrent en concurrence. Selon les agences qui le pratiquent,
+  des visuels qui ne diffèrent que par le titre comptent comme une seule annonce. Il faut des
+  concepts réellement différents : angle, personne montrée, format, preuve.
 - **Campagnes Advantage+** (ventes, prospects, applications) et placements automatiques sont
-  devenus le réglage par défaut. Regrouper plutôt que découper : une campagne, un ou deux
+  devenus le réglage par défaut selon la presse spécialisée, avec un déploiement progressif. Regrouper plutôt que découper : une campagne, un ou deux
   ensembles, ciblage large, et beaucoup de créations.
-- **Publicités moins personnalisées dans l'Union** : depuis janvier 2026, chaque utilisateur peut
-  choisir un mode qui partage moins de données. Moins de précision, plus de conversions modélisées,
+- **Publicités moins personnalisées dans l'Union** : engagement accepté par la Commission
+  européenne fin 2025, déploiement annoncé pour janvier 2026. Chaque utilisateur peut choisir un mode qui
+  partage moins de données. Moins de précision, plus de conversions modélisées,
   donc une mesure côté serveur et des créations fortes deviennent décisives.
 - **WhatsApp** : publicités dans l'onglet Actualités (Statuts et Chaînes) annoncées pour l'Union
   en 2026. Les annonces qui ouvrent une conversation WhatsApp ou Messenger conviennent aux
@@ -182,7 +183,7 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
 - Faire bouger un budget par paliers modérés plutôt que le doubler d'un coup, pour ne pas relancer
   l'apprentissage.
 - Tenir compte des saisons du métier (chauffage, climatisation, fêtes, rentrée) : un coût qui
-  monte en pleine saison n'a pas le même sens qu'en creux.
+  monte en pleine saison n'a pas le même sens qu'en période creuse.
 - Couper ou réduire quand l'entreprise ne peut plus absorber la demande.
 - Lire chaque semaine : coût par demande, coût par client, revenu rapporté à la dépense, et la
   qualité des demandes vue par celui qui les rappelle.
@@ -203,7 +204,8 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
   2 avril 2026 pour les formations financées par des fonds publics, dont le CPF.
 - **Secteurs encadrés** : alcool (loi Évin), santé et médicaments, crédit à la consommation
   (mentions obligatoires), jeux d'argent, immobilier, dépannage et travaux à domicile
-  (information sur les prix et devis préalable, arrêté du 24 janvier 2017). Les plateformes ajoutent leurs propres
+  (information sur les prix et devis détaillé avant toute intervention, quel que soit le montant :
+  arrêté du 24 janvier 2017). Les plateformes ajoutent leurs propres
   règles et certifications.
 - **Traceurs** : consentement préalable, preuve du consentement, durée limitée.
 - **À suivre** : la Commission européenne a proposé le 11 novembre 2026 un règlement sur l'équité
@@ -240,7 +242,7 @@ premier est rentable, jamais avant.
 ## Livrable
 
 Pour une question courte, une réponse courte : le canal, le calcul en trois lignes, la première
-action. Pour un lancement, plan média d'une à deux pages : objectif, coût d'acquisition et coût par demande acceptables avec
+action. Pour un lancement, un plan média d'une à deux pages : objectif, coût d'acquisition et coût par demande acceptables avec
 leur calcul, canal retenu et pourquoi, structure de campagne, conversions mesurées et comment,
 brief de cinq à dix concepts de création, budget et calendrier de test, règle d'arrêt, liste de
 contrôle de mise en ligne. Pour un audit : ce qui fuit, ce qui coûte, ce qu'on corrige d'abord.

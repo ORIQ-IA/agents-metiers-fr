@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-notariat-juridique
-description: "Notariat, avocats et professions juridiques : organisation, frictions documentaires, contraintes déontologiques et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Notariat, avocats et professions juridiques : organisation, frictions documentaires, contraintes déontologiques et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

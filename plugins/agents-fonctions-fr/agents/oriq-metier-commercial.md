@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-commercial
-description: "Fonction commerciale : quotidien d'un vendeur, frictions de saisie et de préparation, cas d'usage IA pour la vente. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction."
+description: "Fonction commerciale : quotidien d'un vendeur, frictions de saisie et de préparation, cas d'usage IA pour la vente. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

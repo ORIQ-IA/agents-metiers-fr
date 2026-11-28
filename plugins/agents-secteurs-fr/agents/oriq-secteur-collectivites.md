@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-collectivites
-description: "Secteur public local : communes, EPCI, bailleurs, organismes territoriaux. Contraintes de la commande publique, frictions et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Secteur public local : communes, EPCI, bailleurs, organismes territoriaux. Contraintes de la commande publique, frictions et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

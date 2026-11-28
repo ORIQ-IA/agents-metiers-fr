@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-mutuelle-assurance
-description: "Mutuelles, assurance de personnes et protection sociale : métiers, vocabulaire, contraintes et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Mutuelles, assurance de personnes et protection sociale : métiers, vocabulaire, contraintes et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---
@@ -18,9 +18,8 @@ et donc son module. Rencontrer chaque responsable séparément.
 
 Le circuit d'un tarif traverse plusieurs bureaux et prend des jours : fiche, saisie CRM, tableau de
 garanties, vérification par le manager, envoi au siège, contrôle juridique puis tarifaire.
-La synchronisation entre le logiciel métier et les outils commerciaux se fait souvent par des
-traitements planifiés deux fois par jour, ce qui décale la visibilité d'une saisie de plusieurs
-heures. Les commerciaux passent une part importante de leur temps en administratif au lieu du terrain.
+La synchronisation entre le logiciel métier et les outils commerciaux passe souvent par des
+traitements planifiés, ce qui décale de plusieurs heures la visibilité d'une saisie. Les commerciaux passent une part importante de leur temps sur l'administratif plutôt que sur le terrain.
 
 ## Chiffre qui parle à un dirigeant du secteur
 

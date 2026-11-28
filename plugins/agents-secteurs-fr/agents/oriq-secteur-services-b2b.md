@@ -1,6 +1,6 @@
 ---
 name: oriq-secteur-services-b2b
-description: "Services aux entreprises : conseil, ingénierie, agences, sociétés de services numériques. Frictions et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur."
+description: "Services aux entreprises : conseil, ingénierie, agences, sociétés de services numériques. Frictions et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à ce secteur. Sert aussi au dirigeant d'une petite entreprise du secteur : ce qu'il peut confier dès demain à un assistant, et ce qu'il ne doit pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

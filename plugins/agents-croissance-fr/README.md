@@ -1,6 +1,6 @@
 # Agents croissance FR
 
-Deux agents pour trouver des clients quand on est une TPE, un indépendant ou une petite PME. Ils font le travail jusqu'au bout : un plan média chiffré, un tunnel écrit étape par étape, avec les règles françaises de prospection.
+Deux agents pour trouver des clients quand on est une TPE, un indépendant ou une petite PME. Ils livrent un plan média chiffré et un tunnel écrit étape par étape, avec les règles françaises de prospection.
 
 ## Installation
 

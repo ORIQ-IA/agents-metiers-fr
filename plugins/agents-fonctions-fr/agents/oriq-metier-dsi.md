@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-dsi
-description: "Direction des systèmes d'information : objections, exigences de sécurité et conditions d'acceptation d'un projet IA. Utiliser dès qu'une direction technique entre dans la boucle."
+description: "Direction des systèmes d'information : objections, exigences de sécurité et conditions d'acceptation d'un projet IA. Utiliser dès qu'une direction technique entre dans la boucle. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: opus
 ---

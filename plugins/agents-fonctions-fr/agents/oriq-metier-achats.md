@@ -1,6 +1,6 @@
 ---
 name: oriq-metier-achats
-description: "Fonction achats et approvisionnement : sourcing, consultations, contrats fournisseurs et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction."
+description: "Fonction achats et approvisionnement : sourcing, consultations, contrats fournisseurs et cas d'usage IA. Utiliser pour concevoir ou évaluer un système IA destiné à cette fonction. Utile aussi au dirigeant qui tient lui-même cette fonction dans une TPE ou une petite PME : par quoi commencer avec un assistant, et ce qu'il ne faut pas lui confier."
 tools: Read, Write, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 ---

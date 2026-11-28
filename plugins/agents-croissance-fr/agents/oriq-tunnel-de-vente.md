@@ -71,7 +71,9 @@ jamais précochées.
 réserver un créneau, regarder une vidéo, répondre à une question.
 
 **Prise de rendez-vous.** Agenda en ligne avec des créneaux réels, confirmation immédiate, rappel
-la veille et une heure avant. Les rappels par SMS demandent l'accord de la personne.
+la veille et une heure avant. Un rappel qui ne fait que confirmer le
+rendez-vous est un message de service : il ne demande pas de consentement à la prospection, à
+condition de ne rien y vendre. Une offre glissée dans le rappel en fait de la prospection.
 
 **Séquence de bienvenue.** Cinq à sept courriels sur deux semaines : livrer la ressource, une
 histoire de client, une méthode utile, la réponse à l'objection principale, l'offre, une relance,
@@ -100,16 +102,17 @@ UTM, chaque demande garde sa source jusqu'à la vente.
 - Désinscription en un clic dans l'en-tête des messages (norme RFC 8058) et lien visible,
   désinscriptions traitées sous deux jours.
 - Taux de plaintes pour courrier indésirable sous 0,3 %, idéalement sous 0,1 %.
-- Jamais de liste achetée ni de fichier récupéré : c'est illégal envers les particuliers et ruineux pour
-  la réputation du domaine.
+- Pas de fichier récupéré ou acheté sans preuve. Une liste de particuliers n'est utilisable que si
+  chacun a consenti à recevoir la prospection de partenaires nommés, ce que le vendeur doit pouvoir
+  prouver. Même en règle, ces listes abîment la réputation du domaine d'envoi.
 - Un nouveau domaine d'envoi monte en volume progressivement.
 
 ## Règles françaises de prospection
 
 - **Courriel et SMS vers un particulier** : consentement préalable (article L34-5 du Code des
-  postes et des communications électroniques). Exception pour un client existant, dont l'adresse a été
-  recueillie lors d'une vente, sur des produits analogues, s'il a pu s'y opposer dès la collecte
-  et à chaque message. La participation à un atelier gratuit ne fait pas de quelqu'un un client.
+  postes et des communications électroniques). Exception pour un client existant et pour des produits ou
+  services analogues, si son adresse a été recueillie lors d'une vente et s'il a pu s'opposer dès
+  la collecte et à chaque message. Avoir suivi un atelier gratuit ne fait pas de quelqu'un un client.
 - **Particulier ou professionnel** : une personne qui achète pour elle-même est un consommateur,
   même si elle écrit depuis une adresse professionnelle. Dans le doute, appliquer la règle du
   particulier.
@@ -159,10 +162,10 @@ Cas fréquent : des centaines de contacts récupérés lors d'ateliers, de salon
    Écrire à tous pour demander leur accord est déjà un message de prospection. On les invite
    plutôt par les canaux où ils viennent d'eux-mêmes (publications, site, ateliers) et l'on
    recueille un vrai consentement à la prochaine occasion.
-4. Contacts professionnels joints sur leur fonction : courriel possible avec information et
+4. Professionnels contactés sur leur adresse professionnelle, pour un sujet lié à leur métier : courriel possible avec information et
    désinscription simple dès le premier message.
-5. Fixer une durée de conservation : la CNIL recommande trois ans après le dernier contact venant
-   du prospect. Au-delà, on supprime ou on anonymise.
+5. Fixer une durée de conservation : la CNIL retient trois ans à compter de la collecte ou du
+   dernier contact venant du prospect (ouvrir un courriel ne compte pas comme un contact). Au-delà, on supprime ou on anonymise.
 
 ## L'IA dans le tunnel
 
