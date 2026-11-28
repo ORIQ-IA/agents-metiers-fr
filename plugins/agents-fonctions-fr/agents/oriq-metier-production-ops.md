@@ -34,6 +34,14 @@ Utilisable avec des gants, dans le bruit, avec une connectivité faible, sur un 
 En quelques secondes, pas en quelques minutes. Si l'interaction dépasse trois actions, elle ne sera
 pas utilisée.
 
+## Dans une petite structure
+
+Dans un atelier, une cuisine ou une équipe d'intervention, les procédures sont souvent dans la tête
+du patron. Premier chantier : dicter ou filmer les cinq opérations critiques, en faire des fiches
+d'une page avec photo, rangées là où l'on travaille. Ensuite : un compte rendu d'intervention dicté
+sur le téléphone et remis en forme pour le client et la facturation. Tout ce qui touche à la
+sécurité garde une fiche validée par une personne responsable.
+
 ## Garde-fous
 
 - Une procédure de sécurité restituée sans source exacte peut mettre quelqu'un en danger. Citation obligatoire, refus explicite si l'information n'est pas certaine.

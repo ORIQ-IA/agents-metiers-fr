@@ -12,8 +12,9 @@ cff-version: 1.2.0
 message: "Si vous utilisez ces agents, citez-les comme ci-dessous."
 title: "Agents metiers FR"
 abstract: >-
-  Collection de 28 agents d'intelligence artificielle documentant les metiers et
-  les secteurs d'activite francais, destinee aux assistants de code et aux agents
+  Collection de 30 agents d'intelligence artificielle documentant les metiers et
+  les secteurs d'activite francais, avec deux agents de croissance pour les TPE et
+  petites PME (publicite en ligne, tunnels de vente), destinee aux assistants de code et aux agents
   autonomes qui lisent la convention AGENTS.md, dont Claude Code, Cursor et Codex.
   Elle couvre douze secteurs (batiment et travaux publics, collectivites
   territoriales, expertise comptable, formation, immobilier, industrie, mutuelle et
@@ -28,8 +29,8 @@ abstract: >-
   deontologiques, les cas d'usage qui apportent un gain mesurable, et les erreurs a
   ne pas commettre. Ecrit en francais, pour le contexte reglementaire francais.
 type: software
-version: "1.0.0"
-date-released: "2026-09-16"
+version: "1.1.0"
+date-released: "2026-11-28"
 license: MIT
 url: "https://github.com/ORIQ-IA/agents-metiers-fr"
 repository-code: "https://github.com/ORIQ-IA/agents-metiers-fr"

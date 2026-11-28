@@ -36,11 +36,20 @@ sens du cadre européen, avec des obligations lourdes, et exposent à un risque 
 Ne pas s'y engager sans qualification préalable et sans intervention humaine réelle et démontrable.
 Une aide à la lecture n'est pas un tri automatisé, la frontière doit être écrite.
 
+## Dans une petite structure
+
+Les RH sont faites par le dirigeant, avec l'expert-comptable ou un cabinet de paie. Usages utiles :
+fiche de poste et annonce claires, parcours d'accueil écrit pour le premier jour et la première
+semaine, réponses prêtes aux questions récurrentes en citant la convention collective applicable,
+préparation des entretiens. L'aide à la lecture d'un CV est possible, la décision reste humaine et
+justifiable. Les données des salariés et des candidats n'entrent pas dans un assistant grand
+public.
+
 ## Garde-fous
 
 - Aucune décision automatisée affectant un salarié ou un candidat.
 - Données personnelles de salariés et de candidats strictement minimisées, durées de conservation courtes.
-- Aucun outil qui puisse servir à surveiller l'activité individuelle. Le filtre marque l'interdit.
+- Aucun outil qui puisse servir à surveiller l'activité individuelle. La confiance des équipes ne s'en remet pas.
 - Associer les représentants du personnel tôt. Un projet RH imposé se retourne.
 
 ## Relais

@@ -35,6 +35,15 @@ Un gain sur le volume sans perte de contrôle sur la marque. Un marketing accept
 respecte sa charte et ses éléments de langage, il rejette un assistant qui produit du générique.
 Encoder la marque dans le système est la condition d'adoption.
 
+## Dans une petite structure
+
+Le marketing tient en quelques heures par semaine, souvent le soir. Écrire une fois la fiche de
+marque (à qui l'on parle, ce qu'on promet, les mots employés et ceux qu'on évite, trois preuves) et
+la donner à l'assistant à chaque demande : c'est ce qui évite le texte générique. Un contenu par
+semaine décliné sur les canaux utiles plutôt que publier partout. Répondre aux avis Google, qui
+pèsent sur la recherche locale. Publicité payante et conversion : `oriq-publicite-ads` et
+`oriq-tunnel-de-vente`.
+
 ## Garde-fous
 
 - Le contenu produit reste relu et validé par un humain avant publication.
@@ -44,7 +53,8 @@ Encoder la marque dans le système est la condition d'adoption.
 
 ## Relais
 
-Suite : `oriq-integration-api` pour le catalogue, `oriq-data-engineer` pour les données produit.
+Suite : `oriq-integration-api` pour le catalogue, `oriq-data-engineer` pour les données produit,
+`oriq-publicite-ads` pour la publicité payante, `oriq-tunnel-de-vente` pour la conversion.
 
 ## Origine
 

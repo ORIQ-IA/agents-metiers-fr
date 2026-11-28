@@ -39,6 +39,15 @@ Extraction d'un dossier de consultation vers un chiffrage préparé, préparatio
 pour un appel d'offres, compte rendu de chantier dicté à la voix, suivi des pièces administratives
 des sous-traitants avec alerte d'expiration, recherche dans les pièces d'un marché.
 
+## Dans une petite structure
+
+Chez un artisan seul ou dans une petite entreprise du bâtiment, le devis se fait le soir et les
+relances rarement. Gains rapides : un modèle de devis par type de chantier avec ses postes et les
+mentions obligatoires, le devis dicté depuis le chantier puis remis en forme, la relance des devis
+non signés à sept et quinze jours, le compte rendu de visite avec photos envoyé le jour même, le
+suivi des attestations des sous-traitants. Pour trouver des chantiers : fiche Google et avis
+d'abord, puis `oriq-publicite-ads` sur la zone.
+
 ## Garde-fous
 
 - L'extraction depuis un scan doit être vérifiée, pas supposée. Une erreur de quantité dans un devis coûte directement de l'argent.

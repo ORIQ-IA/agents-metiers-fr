@@ -38,6 +38,15 @@ Constitution des preuves qualité à partir des traces existantes, aide au monta
 financement, adaptation de supports à un public ou à un secteur, production d'évaluations et de
 corrigés, suivi et relance des stagiaires, réponse aux consultations.
 
+## Dans une petite structure
+
+Chez un formateur indépendant ou dans un petit organisme, la certification qualité, quand elle est
+requise, et les financeurs prennent le temps de la pédagogie. Usages utiles : preuves préparées
+indicateur par indicateur à partir des documents existants, programme adapté à un public,
+évaluations et corrigés, relances des stagiaires. La promotion d'une formation financée par le CPF
+porte des mentions obligatoires renforcées depuis le 2/04/2026 : les vérifier avant toute
+publicité.
+
 ## Garde-fous
 
 - Les supports produits sont lus par des stagiaires et des auditeurs. Français impeccable, aucun marqueur de génération.

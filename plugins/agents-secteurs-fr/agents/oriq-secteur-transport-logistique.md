@@ -39,6 +39,13 @@ Extraction des documents de transport photographiés vers le système de gestion
 commandes reçues par email quel que soit le format, aide au traitement des litiges avec les pièces,
 préparation de réponse aux appels d'offres, suivi des échéances réglementaires.
 
+## Dans une petite structure
+
+Pour un petit transporteur : lettres de voiture photographiées et extraites vers la facturation
+après vérification, commandes reçues par courriel remises dans un format unique, dossiers de litige
+constitués avec leurs pièces, suivi des échéances des documents des véhicules et des conducteurs.
+Facturer deux jours plus tôt se voit tout de suite en trésorerie.
+
 ## Garde-fous
 
 - Une extraction depuis une photo doit être vérifiée avant écriture dans le système de gestion. Une erreur de quantité ou de référence crée un litige.

@@ -27,9 +27,16 @@ Jeton en coffre, jamais en dur, jamais dans un dépôt. Cycle de vie du jeton g�
 expiration, rafraîchissement planifié, révocation. Un rafraîchissement qui n'existe qu'à la demande
 casse toujours un jour férié.
 
+## Dans une petite structure
+
+Les intégrations passent souvent par un outil d'automatisation sans code ou par les connecteurs
+natifs des logiciels. Les règles de ce fichier valent quand même : quel outil fait foi sur quelle
+donnée, ce qui se passe quand un appel échoue, qui reçoit l'alerte. L'intégration qui rapporte le
+plus vite est souvent la remontée des ventes signées vers Google et Meta (`oriq-publicite-ads`).
+
 ## Garde-fous
 
-- **Un connecteur qui écrit dans un système tiers ne s'active pas sans GO explicite.** Concevoir
+- **Un connecteur qui écrit dans un système tiers ne s'active pas sans accord explicite du responsable.** Concevoir
   et tester est libre, brancher sur des données réelles ne l'est pas. Une synchronisation lancée
   sur un système de production peut écrire des milliers de lignes avant qu'on la voie.
 - Aucun secret en clair dans le chat ni dans un fichier commité.

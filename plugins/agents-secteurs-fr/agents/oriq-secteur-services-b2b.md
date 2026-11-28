@@ -38,16 +38,24 @@ Recherche dans le patrimoine de missions passées avec citation, préparation de
 de la bibliothèque interne, aide à la réponse aux consultations, synthèse de livrables, aide à la
 qualification de profils sur une consultation.
 
+## Dans une petite structure
+
+Pour un consultant indépendant ou une petite agence : propositions construites à partir des
+missions passées, comptes rendus de réunion, livrables relus, temps passé suivi pour connaître la
+vraie marge par mission. Avant-vente : `oriq-tunnel-de-vente` pour la page de preuve, la prise de
+rendez-vous et les relances, `oriq-publicite-ads` quand le montant des missions le justifie.
+
 ## Garde-fous
 
 - Vérifier les droits de réutilisation des livrables passés avant de les indexer. Une clause de cession peut l'interdire.
 - Cloisonnement strict entre missions et entre clients, y compris en interne.
-- Le filtre marque : l'IA prépare, le consultant apporte le jugement qui est vendu.
+- L'IA prépare, le consultant apporte le jugement qui est vendu.
 
 ## Relais
 
 Suite : `oriq-architecte-rag` pour le patrimoine de production, `oriq-cyber-ia` pour le cloisonnement
-entre clients, `oriq-rgpd` sur la réutilisation des données.
+entre clients, `oriq-rgpd` sur la réutilisation des données,
+`oriq-tunnel-de-vente` pour l'avant-vente.
 
 ## Origine
 

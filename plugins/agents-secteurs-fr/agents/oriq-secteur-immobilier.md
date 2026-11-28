@@ -37,6 +37,14 @@ Vérification de complétude d'un dossier de vente, recherche dans les documents
 citation, préparation de réponse aux copropriétaires, aide à la rédaction de procès-verbal
 d'assemblée, extraction des données de diagnostics, suivi des échéances de validité.
 
+## Dans une petite structure
+
+Dans une petite agence ou chez un mandataire indépendant : annonces rédigées à partir de la fiche
+du bien sans affirmation invérifiable, relance des acquéreurs et des vendeurs, liste de complétude
+des pièces d'un dossier de vente, réponses aux questions récurrentes des locataires en gestion.
+Les mentions obligatoires d'une annonce, dont les honoraires et la performance énergétique, se
+vérifient avant publication.
+
 ## Garde-fous
 
 - Une information contractuelle restituée sans source engage la responsabilité du professionnel. Citation obligatoire.

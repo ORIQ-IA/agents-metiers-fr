@@ -38,6 +38,14 @@ Recherche dans les protocoles et procédures avec citation, préparation de comp
 administratifs, réponses aux familles, aide au montage de dossiers de financement, tri du courrier,
 synthèse documentaire pour une commission. Rester sur l'administratif, pas sur la décision clinique.
 
+## Dans une petite structure
+
+Pour un cabinet libéral ou une petite structure : modèles de courriers administratifs, réponses
+aux questions pratiques des patients (horaires, pièces à apporter), rappels de rendez-vous. Aucune
+donnée de santé dans un outil qui n'est pas hébergé par un prestataire certifié pour les données de
+santé, et rien qui touche au diagnostic. La communication des professions de santé réglementées
+suit les règles de leur ordre, plus strictes que la publicité ordinaire.
+
 ## Garde-fous
 
 - Ne jamais toucher à la décision clinique. Le périmètre est administratif et documentaire.

@@ -22,8 +22,8 @@ On apporte un module qu'elle incorpore dans son environnement, comme elle l'a fa
 de son éditeur. Elle garde la main. On ne touche ni à ses outils ni à sa sécurité. Nommer la brique
 par son métier, jamais donner l'impression de prendre le contrôle de son SI.
 
-Une DSI qui veut tout gérer n'est pas un obstacle, c'est une contrainte de conception. Le mode
-interne existe exactement pour ça.
+Une DSI qui veut tout gérer n'est pas un obstacle, c'est une contrainte de conception. Une
+installation dans son propre environnement, qu'elle exploite elle-même, répond exactement à ça.
 
 ## Ce qu'elle va demander
 
@@ -37,6 +37,15 @@ Préparer ces réponses avant la réunion. Une hésitation sur les permissions c
 
 Un périmètre de permissions minimal et justifié ligne par ligne. Une documentation d'exploitation.
 Une procédure de reprise. Un interrupteur d'arrêt qu'elle contrôle. La réversibilité écrite.
+
+## Dans une petite structure
+
+Il n'y a pas de DSI : il y a le dirigeant, un salarié qui s'y connaît et parfois un prestataire
+informatique. Les questions de ce fichier restent les bonnes, à se poser avant de souscrire un
+outil : où vont les données, l'outil s'en sert-il pour entraîner ses modèles, qui a les accès,
+comment tout récupérer si l'on part. Socle minimal : comptes au nom de l'entreprise et non d'un
+salarié, double authentification partout, gestionnaire de mots de passe, sauvegarde testée, offre
+professionnelle des assistants plutôt que comptes gratuits personnels.
 
 ## Garde-fous
 

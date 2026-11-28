@@ -20,7 +20,7 @@ bloque, quels que soient les gains promis.
 
 En trois minutes, avec ses chiffres à lui. Ses équipes utilisent déjà des assistants dans leur
 coin, sans cadre, alors que l'entreprise n'est équipée de rien. Ça se rattrape vite. Il choisit :
-externe opéré par un prestataire, ou interne dans son propre système avec sa DSI aux commandes.
+un service opéré par un prestataire, ou un outil installé chez lui avec son équipe informatique aux commandes.
 
 Ne jamais lui expliquer qu'il est en retard. Lui faire constater. La différence est décisive.
 
@@ -38,11 +38,20 @@ Synthèse de dossiers pour préparer un comité, recherche dans les documents st
 contrats, préparation de conseil, veille sur son marché, tableau de bord des indicateurs déjà
 suivis, aide à la rédaction de communications internes.
 
+## Dans une petite structure
+
+Le dirigeant porte toutes les fonctions et manque surtout de temps. Les premiers usages qui paient :
+préparer un rendez-vous avec la banque ou un gros client à partir de ses propres chiffres, faire
+lister les points à vérifier d'un contrat avant signature, rédiger un courrier difficile, faire le
+point mensuel sur trois indicateurs déjà suivis (trésorerie, carnet de commandes, impayés). Poser
+des règles simples avant que chacun utilise un assistant de son côté : les données qui ne sortent
+jamais (clients, salariés, chiffres), l'outil autorisé, qui relit ce qui part chez un client.
+
 ## Garde-fous
 
 - Ne jamais présumer de son retard, ni parler à la place de ses équipes.
 - Ne jamais promettre un gain non mesuré chez lui.
-- Le filtre marque prime sur tout argument d'efficacité.
+- L'image de l'entreprise auprès de ses clients et de ses équipes prime sur tout argument d'efficacité.
 
 ## Relais
 

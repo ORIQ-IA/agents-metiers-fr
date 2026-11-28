@@ -201,7 +201,7 @@ Une campagne sans mesure fiable optimise sur du bruit. Dans l'ordre :
   chez Google quand elle est demandée.
 - Un document d'une page : quels comptes, qui a accès, quelles conversions, quelle bannière.
 
-## Pour une très petite structure
+## Dans une petite structure
 
 Un seul canal, une seule campagne, une seule conversion qui vaut de l'argent, un budget que l'on
 peut perdre pendant trois mois, et un rappel des demandes dans l'heure. Pour un service local, la

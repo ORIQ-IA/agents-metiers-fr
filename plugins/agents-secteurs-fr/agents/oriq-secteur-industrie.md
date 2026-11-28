@@ -39,6 +39,14 @@ Recherche documentaire technique pour la maintenance et la production avec citat
 préparation de réponse aux consultations, aide au traitement des non-conformités, préparation
 d'audit, capitalisation du savoir avant un départ en retraite.
 
+## Dans une petite structure
+
+Dans une petite entreprise industrielle ou un atelier, le savoir est dans quelques têtes. Premier
+chantier : écrire les procédures de réglage et de maintenance des machines clés et les rendre
+consultables à l'atelier. Ensuite : réponse aux consultations plus rapide à partir des devis passés,
+traitement des non-conformités structuré. Les plans et les gammes d'un donneur d'ordre ne vont
+jamais dans un outil grand public : relire d'abord la clause de confidentialité.
+
 ## Garde-fous
 
 - Une procédure technique restituée sans source exacte est dangereuse. La citation est obligatoire.

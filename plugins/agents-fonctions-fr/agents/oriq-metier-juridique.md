@@ -35,6 +35,15 @@ Chaque réponse cite le passage exact et le document. Sans cela, le juriste doit
 le gain disparaît. La citation n'est pas un confort d'interface, c'est ce qui rend l'outil
 utilisable dans cette fonction.
 
+## Dans une petite structure
+
+Il n'y a pas de juriste : le dirigeant signe, parfois après un appel à son avocat ou à son
+expert-comptable. Usage utile : faire lister les clauses à risque d'un contrat reçu (durée et
+reconduction, résiliation, pénalités, responsabilité, propriété des livrables, juridiction), puis
+faire trancher les points rouges par un professionnel. Tenir un tableau des contrats avec
+échéances et préavis. Des conditions générales rédigées à partir d'un modèle se font relire par un
+avocat avant mise en ligne. Un texte cité se vérifie sur Légifrance.
+
 ## Garde-fous
 
 - Le système prépare et signale, le juriste analyse et décide. Jamais de conclusion juridique présentée comme un avis.

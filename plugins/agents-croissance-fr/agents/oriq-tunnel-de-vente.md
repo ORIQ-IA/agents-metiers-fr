@@ -140,7 +140,7 @@ personnaliser une relance à partir de ce que la personne a écrit, à proposer 
 textes à tester. Elle ne se fait pas passer pour un humain, n'invente ni témoignage ni chiffre, et
 transmet à une personne dès que la demande sort du cadre.
 
-## Pour une très petite structure
+## Dans une petite structure
 
 Une page, un formulaire court, un agenda en ligne, un outil de courriel, un tableur ou un petit
 CRM. Ordre de construction : d'abord la page et le rappel rapide, puis la prise de rendez-vous,

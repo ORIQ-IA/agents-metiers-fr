@@ -40,6 +40,12 @@ Saisie CRM à la voix, création de fiche entreprise à partir d'un identifiant 
 tarifaire sans ressaisie, recherche dans les garanties et les contrats avec citation de la source,
 tri des boîtes génériques, préparation de rendez-vous, rédaction d'attestations et de courriers.
 
+## Dans une petite structure
+
+Pour un courtier ou un agent indépendant : préparation des rendez-vous, comparaison de garanties
+avec citation des tableaux, compte rendu qui trace le devoir de conseil, relances avant échéance.
+Les données de santé des clients ne vont jamais dans un outil non contractualisé.
+
 ## Garde-fous
 
 - Les grilles de garanties sont des tableaux : l'extraction s'aligne par séquence, jamais par index de colonne.

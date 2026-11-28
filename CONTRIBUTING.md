@@ -11,13 +11,18 @@ correction de praticien vaut le plus.
 
 ## Ajouter un secteur ou une fonction
 
-Reprenez la structure décrite dans [CHARTE.md](CHARTE.md). Un agent utile tient en une cinquantaine
-de lignes. Ce qui compte est la densité, pas la longueur : chaque phrase doit apprendre quelque
+Reprenez la structure décrite dans [CHARTE.md](CHARTE.md). Un agent de connaissance métier tient en
+une soixantaine de lignes, section « Dans une petite structure » comprise. Un agent de croissance, qui
+fait le travail lui-même, peut aller beaucoup plus loin. Ce qui compte est la densité, pas la longueur : chaque phrase doit apprendre quelque
 chose qu'on ne trouve pas dans un article générique.
 
 Nommage : `oriq-secteur-<nom>.md` dans `plugins/agents-secteurs-fr/agents/`,
 `oriq-metier-<nom>.md` dans `plugins/agents-fonctions-fr/agents/`. Un agent transverse va dans
-`plugins/agents-transverses-fr/agents/`.
+`plugins/agents-transverses-fr/agents/`, un agent de croissance dans `plugins/agents-croissance-fr/agents/`.
+
+Tout fait daté (fonctionnalité d'une plateforme, seuil, prix, texte de loi récent) porte sa date de
+vérification dans le fichier. Un agent copié dans une conversation n'a pas toujours accès au web :
+la date est alors son seul indice de fraîcheur.
 
 ## Ce qui sera refusé
 

@@ -39,6 +39,14 @@ vérification de cohérence des pièces d'un dossier. Préparation de projet d'a
 trame et des données du dossier. Suivi des délais et alertes. Réponse aux questions récurrentes
 des clients sur l'avancement.
 
+## Dans une petite structure
+
+Dans une petite étude ou chez un avocat seul : recherche de précédents dans ses propres actes,
+liste des pièces à réclamer par type de dossier, suivi des délais, réponses d'avancement aux
+clients. Le secret professionnel exclut les assistants grand public pour les données de dossier :
+outil professionnel contractualisé, localisation des données connue, aucun entraînement sur les
+contenus.
+
 ## Garde-fous
 
 - Le contrôle d'accès s'applique à la récupération, jamais seulement à l'affichage. Un filtrage après coup ne protège rien.

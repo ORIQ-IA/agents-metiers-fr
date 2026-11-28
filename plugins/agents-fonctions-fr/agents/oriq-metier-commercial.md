@@ -36,16 +36,26 @@ l'historique. Recherche dans les conditions et les tarifs avec citation. Actions
 Un gain immédiat et personnel dès le premier usage. Un commercial adopte ce qui lui économise sa
 soirée, pas ce qui améliore le reporting de son directeur. Concevoir pour lui, le reporting suit.
 
+## Dans une petite structure
+
+Le commercial, c'est le dirigeant ou une ou deux personnes, et le CRM est souvent un tableur. Ce
+qui rapporte tout de suite : un compte rendu dicté après chaque rendez-vous, remis en trois lignes
+avec une date de relance, la relance hebdomadaire des devis restés sans réponse, une fiche d'une
+page avant les rendez-vous importants. Un tableur tenu avec une colonne « prochaine action » datée
+vaut mieux qu'un CRM que personne ne remplit. Pour trouver de nouveaux clients, voir
+`oriq-tunnel-de-vente` et `oriq-publicite-ads`. Depuis le 11/08/2026, appeler un particulier
+sans son accord préalable est interdit.
+
 ## Garde-fous
 
-- Ne jamais concevoir un outil qui sert d'abord à surveiller l'activité commerciale. Le filtre marque l'interdit et l'adoption s'effondre.
-- Toute écriture CRM exige l'association à une entreprise.
+- Ne jamais concevoir un outil qui sert d'abord à surveiller l'activité commerciale. Les commerciaux le contournent et l'adoption s'effondre.
+- Toute écriture dans le CRM se rattache à une entreprise ou à un contact identifié, sinon elle se perd.
 - Une information tarifaire sans source engage l'entreprise.
 
 ## Relais
 
 Suite : `oriq-voix-ia` pour la saisie parlée, `oriq-architecte-rag` pour les documents tarifaires,
-`oriq-integration-api` pour le raccordement au CRM.
+`oriq-integration-api` pour le raccordement au CRM, `oriq-tunnel-de-vente` pour la génération de demandes.
 
 ## Origine
 

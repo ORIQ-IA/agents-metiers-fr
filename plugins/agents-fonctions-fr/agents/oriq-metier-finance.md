@@ -35,6 +35,16 @@ Le taux d'exactitude démontré sur leurs propres pièces, pas sur un échantill
 directeur financier accepte un outil qui signale ce dont il n'est pas sûr plutôt qu'un outil qui
 répond toujours. Le refus explicite est ici une qualité, pas un défaut.
 
+## Dans une petite structure
+
+La finance, c'est le dirigeant, parfois une assistante, et l'expert-comptable. Gains rapides :
+relances d'impayés graduées (rappel courtois, relance ferme, mise en demeure), rapprochement du
+relevé bancaire et des factures, liste de questions pour l'expert-comptable avant le bilan, plan
+de trésorerie sur treize semaines à partir des encaissements et décaissements connus. Facture
+électronique : réception obligatoire pour toutes les entreprises depuis le 1/09/2026, émission
+obligatoire pour les PME et microentreprises au 1/09/2027, par une plateforme agréée dont la liste
+est publiée sur impots.gouv.fr.
+
 ## Garde-fous
 
 - Aucune écriture comptable automatique sans validation. Le système prépare, l'humain valide.

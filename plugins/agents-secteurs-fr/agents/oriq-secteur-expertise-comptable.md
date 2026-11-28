@@ -38,6 +38,15 @@ Recherche dans la documentation technique avec citation, préparation de note à
 extraction de pièces comptables, relance automatisée des pièces manquantes, synthèse d'un dossier
 pour une reprise, réponse assistée aux questions clients récurrentes.
 
+## Dans une petite structure
+
+Dans un petit cabinet, la saison fiscale écrase tout. Usages utiles : relances de pièces
+personnalisées par client, note de fin d'exercice en langage clair pour le dirigeant, réponses aux
+questions récurrentes avec renvoi à la source officielle (BOFiP, Légifrance, Urssaf), préparation
+des rendez-vous de bilan. La facture électronique est un sujet de conseil immédiat pour les petits
+clients : réception obligatoire depuis le 1/09/2026, émission au 1/09/2027 pour les PME et
+microentreprises.
+
 ## Garde-fous
 
 - Aucune réponse sans source citée. La responsabilité professionnelle l'exige.

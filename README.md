@@ -1,7 +1,8 @@
 <img src="assets/banniere.svg" alt="Agents métiers FR, par Oriq" width="100%">
 
-> **28 agents IA** qui connaissent les métiers et les secteurs français.
-> **12 secteurs**, **10 fonctions d'entreprise**, **6 domaines transverses**.
+> **30 agents IA** qui connaissent les métiers et les secteurs français, et qui aident à trouver des clients.
+> **12 secteurs**, **10 fonctions d'entreprise**, **6 domaines transverses**, **2 agents de croissance**.
+> Un pack complet pour une TPE, un indépendant ou une petite PME.
 > Écrits et utilisés en production par [**Oriq**](https://oriq.fr), agence IA française.
 
 [![Par Oriq](https://img.shields.io/badge/par-Oriq-0066FF?style=flat-square)](https://oriq.fr)
@@ -26,6 +27,8 @@ Un agent générique vous répondra que « l'IA peut automatiser la rédaction d
 
 Ces agents sont écrits du deuxième point de vue.
 
+Et ils parlent aussi aux petites structures. Chaque agent a une section « Dans une petite structure » : qui porte la fonction quand il n'y a ni DSI ni juriste, ce qu'on peut faire dès demain avec un assistant, ce qu'il ne faut pas lui confier. Les deux agents de croissance, publicité en ligne et tunnels de vente, font le travail lui-même : un plan média chiffré, un tunnel écrit étape par étape.
+
 ## Ce que ça change
 
 Extrait de `oriq-secteur-notariat-juridique` :
@@ -42,7 +45,7 @@ Extrait de `oriq-secteur-notariat-juridique` :
 > La confidentialité entre dossiers et entre clients est non négociable, y compris à l'intérieur
 > de l'étude. Un système qui laisse fuir un passage d'un dossier vers un autre est disqualifiant.
 
-Chaque agent suit la même structure : l'organisation réelle du métier, les frictions, ce qui déclenche une décision, les contraintes réglementaires, les cas d'usage qui portent, et les garde-fous.
+Chaque agent suit la même structure : l'organisation réelle du métier, les frictions, ce qui déclenche une décision, les contraintes réglementaires, les cas d'usage qui portent, ce que ça donne dans une petite structure, et les garde-fous.
 
 ## Utilisation
 
@@ -68,13 +71,16 @@ Deux commandes à taper dans Claude Code :
 /plugin install agents-secteurs-fr@oriq
 ```
 
-Trois plugins, installez ceux qui vous servent :
+Quatre plugins, installez ceux qui vous servent :
 
 | Plugin | Contenu |
 |---|---|
 | `agents-secteurs-fr` | Les 12 agents sectoriels |
 | `agents-fonctions-fr` | Les 10 agents par fonction d'entreprise |
-| `agents-transverses-fr` | Les 6 agents transverses, appelés par les deux autres |
+| `agents-transverses-fr` | Les 6 agents transverses, appelés par les autres |
+| `agents-croissance-fr` | Les 2 agents de croissance : publicité en ligne, tunnels de vente |
+
+Pour une petite entreprise qui veut tout : installez les quatre.
 
 Les mises à jour arrivent ensuite toutes seules.
 
@@ -100,7 +106,7 @@ cd agents-metiers-fr
 ./install.sh
 ```
 
-Le script copie les agents dans `~/.claude/agents/`. Pour n'installer qu'un groupe : `./install.sh secteurs`.
+Le script copie les agents dans `~/.claude/agents/`. Pour n'installer qu'un groupe : `./install.sh secteurs` (ou `fonctions`, `transverses`, `croissance`).
 
 Pour un seul agent, un fichier suffit :
 
@@ -155,13 +161,22 @@ Les fichiers sont du Markdown avec un en-tête YAML, lisible par tout agent qui 
 | [`oriq-rgpd`](plugins/agents-transverses-fr/agents/oriq-rgpd.md) | Bases légales, minimisation, registre, droits des personnes |
 | [`oriq-voix-ia`](plugins/agents-transverses-fr/agents/oriq-voix-ia.md) | Transcription, synthèse, interruption, conversation parlée |
 
+### Croissance (2)
+
+| Agent | Couvre |
+|---|---|
+| [`oriq-publicite-ads`](plugins/agents-croissance-fr/agents/oriq-publicite-ads.md) | Google Ads, Meta (Facebook, Instagram, WhatsApp), ChatGPT Ads : coût d'acquisition acceptable, mesure et consentement, campagnes, créations, pilotage, règles françaises |
+| [`oriq-tunnel-de-vente`](plugins/agents-croissance-fr/agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, aimant à prospects, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité, droit de la prospection |
+
+Les plateformes publicitaires changent chaque mois. Les faits datés de ces deux agents l'ont été le 28/11/2026, et chacun demande de les revérifier en ligne avant de les annoncer.
+
 Les agents se renvoient la main entre eux. Le bloc « Relais » en fin de fichier indique lequel prendre ensuite.
 
 ## Ce que ces agents ne sont pas
 
 Ce ne sont pas des conseils juridiques. `oriq-rgpd` et les mentions réglementaires des agents sectoriels décrivent un cadre, ils ne remplacent pas un avis.
 
-Ce ne sont pas des agents de code. Ils portent de la connaissance métier, pas des recettes techniques.
+Ce ne sont pas des agents de code. Les 28 agents métier portent de la connaissance de terrain ; les deux agents de croissance produisent des plans, des textes et des listes de contrôle, pas du code.
 
 Ils sont écrits pour le contexte français : vocabulaire, organisation des entreprises, droit applicable.
 
@@ -174,7 +189,9 @@ Claude Code lit `~/.claude/agents/`. Cursor, Codex, Gemini CLI, Aider, Windsurf 
 Non, c'est complémentaire. Votre fichier de projet décrit votre code. Ces agents apportent la connaissance d'un métier ou d'un secteur, qui ne se déduit d'aucun dépôt.
 
 **À quoi ça sert concrètement ?**
-À concevoir ou évaluer un projet IA pour un métier que vous ne connaissez pas de l'intérieur. Par exemple : que faut-il savoir avant de proposer un assistant documentaire à un cabinet d'expertise comptable, quelles contraintes déontologiques pèsent sur une étude notariale, ce qui déclenche vraiment une décision dans une direction des achats, pourquoi une DSI bloque un projet, quelles obligations s'appliquent aux données de santé.
+Pour une petite entreprise : lancer une campagne Google ou Meta avec un budget calculé, écrire une page et une séquence de courriels qui transforment les visiteurs en demandes, savoir ce qu'on peut confier à un assistant dans son métier et ce qu'il ne faut pas lui donner.
+
+Pour un consultant ou une équipe technique : concevoir ou évaluer un projet IA pour un métier que vous ne connaissez pas de l'intérieur. Par exemple : que faut-il savoir avant de proposer un assistant documentaire à un cabinet d'expertise comptable, quelles contraintes déontologiques pèsent sur une étude notariale, ce qui déclenche vraiment une décision dans une direction des achats, pourquoi une DSI bloque un projet, quelles obligations s'appliquent aux données de santé.
 
 **Mon métier n'est pas couvert.**
 Ouvrez une issue en décrivant le métier et ses frictions réelles. Les contributions de praticiens sont ce qui fait la valeur de ce dépôt.
@@ -196,7 +213,7 @@ Les trois dépôts de l'organisation [ORIQ-IA](https://github.com/ORIQ-IA) sont 
 
 ## Index machine
 
-[`agents.json`](agents.json) liste les 28 agents avec leur description et leur chemin, sans avoir
+[`agents.json`](agents.json) liste les 30 agents avec leur description et leur chemin, sans avoir
 à cloner le dépôt ni à interroger l'API GitHub. Il est régénéré par `node scripts/index.mjs`.
 
 C'est ce que lit le connecteur MCP d'Oriq, et ce que peut lire tout outil tiers.
@@ -209,7 +226,7 @@ Un fichier [CITATION.cff](CITATION.cff) est fourni. GitHub affiche un bouton « 
 
 Une correction de terrain vaut mieux qu'un ajout théorique. Si un agent décrit mal votre métier, c'est une issue utile. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Les principes communs aux 28 agents sont dans [CHARTE.md](CHARTE.md).
+Les principes communs aux 30 agents sont dans [CHARTE.md](CHARTE.md).
 
 ## Origine
 
