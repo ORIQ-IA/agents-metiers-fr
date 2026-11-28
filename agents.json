@@ -1,6 +1,6 @@
 {
   "nom": "Agents métiers FR",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "editeur": {
     "nom": "Oriq",
     "site": "https://oriq.fr",
@@ -8,8 +8,8 @@
   },
   "depot": "https://github.com/ORIQ-IA/agents-metiers-fr",
   "licence": "MIT",
-  "citation": "Oriq, agents métiers FR, version 1.0.0, https://github.com/ORIQ-IA/agents-metiers-fr",
-  "total": 28,
+  "citation": "Oriq, agents métiers FR, version 1.1.0, https://github.com/ORIQ-IA/agents-metiers-fr",
+  "total": 30,
   "agents": [
     {
       "nom": "oriq-secteur-btp",
@@ -206,6 +206,20 @@
       "plugin": "agents-transverses-fr",
       "description": "Interfaces vocales : transcription, synthèse, interruption, correction et expérience de conversation parlée. Utiliser pour concevoir, corriger ou arbitrer une fonctionnalité vocale.",
       "chemin": "plugins/agents-transverses-fr/agents/oriq-voix-ia.md"
+    },
+    {
+      "nom": "oriq-publicite-ads",
+      "genre": "croissance",
+      "plugin": "agents-croissance-fr",
+      "description": "Publicité en ligne payante pour une TPE, un indépendant ou une petite PME : Google Ads, Meta (Facebook, Instagram, WhatsApp) et ChatGPT Ads. Calcul du coût d'acquisition acceptable, choix du canal, mesure et consentement, structure de campagne, créations, pilotage et règles françaises. Utiliser pour lancer, reprendre, auditer ou installer un compte publicitaire.",
+      "chemin": "plugins/agents-croissance-fr/agents/oriq-publicite-ads.md"
+    },
+    {
+      "nom": "oriq-tunnel-de-vente",
+      "genre": "croissance",
+      "plugin": "agents-croissance-fr",
+      "description": "Tunnels de vente et acquisition de prospects pour une TPE, un indépendant ou une petite PME : choix du tunnel selon l'offre et le cycle d'achat, page d'atterrissage, aimant à prospects, formulaire qualifiant, prise de rendez-vous, séquences de courriels, relance, paiement, mesure, délivrabilité et règles françaises de prospection. Utiliser pour concevoir, écrire, auditer ou réparer un tunnel.",
+      "chemin": "plugins/agents-croissance-fr/agents/oriq-tunnel-de-vente.md"
     }
   ]
 }
