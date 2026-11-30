@@ -23,16 +23,16 @@
 
   <text x="80" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#ffffff">Agents métiers FR</text>
 
-  <text x="80" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" fill="#9fb3d4">30 agents IA pour les métiers français et la recherche de clients</text>
+  <text x="80" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" fill="#9fb3d4">33 agents IA pour les métiers français et la recherche de clients</text>
 
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#6d84a8">
     <text x="80" y="258">12 secteurs</text>
     <text x="205" y="258">·</text>
     <text x="225" y="258">10 fonctions d'entreprise</text>
     <text x="455" y="258">·</text>
-    <text x="475" y="258">6 domaines transverses</text>
+    <text x="475" y="258">7 domaines transverses</text>
     <text x="680" y="258">·</text>
-  <text x="700" y="258">2 agents de croissance</text>
+  <text x="700" y="258">4 agents de croissance</text>
   <text x="905" y="258">·</text>
     <text x="925" y="258">licence MIT</text>
   </g>

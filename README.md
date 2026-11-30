@@ -1,7 +1,7 @@
 <img src="assets/banniere.svg" alt="Agents métiers FR, par Oriq" width="100%">
 
-> **30 agents IA** qui connaissent les métiers et les secteurs français, et qui aident à trouver des clients.
-> **12 secteurs**, **10 fonctions d'entreprise**, **6 domaines transverses**, **2 agents de croissance**.
+> **33 agents IA** qui connaissent les métiers et les secteurs français, et qui aident à trouver des clients.
+> **12 secteurs**, **10 fonctions d'entreprise**, **7 domaines transverses**, **4 agents de croissance**.
 > Un pack complet pour une TPE, un indépendant ou une petite PME.
 > Écrits et utilisés en production par [**Oriq**](https://oriq.fr), agence IA française.
 
@@ -27,7 +27,7 @@ Un agent générique vous répondra que « l'IA peut automatiser la rédaction d
 
 Ces agents sont écrits du deuxième point de vue.
 
-Et ils parlent aussi aux petites structures. Chaque agent a une section « Dans une petite structure » : qui porte la fonction quand il n'y a ni DSI ni juriste, ce qu'on peut faire dès demain avec un assistant, ce qu'il ne faut pas lui confier. Les deux agents de croissance, publicité en ligne et tunnels de vente, font le travail lui-même : un plan média chiffré, un tunnel écrit étape par étape.
+Et ils parlent aussi aux petites structures. Chaque agent a une section « Dans une petite structure » : qui porte la fonction quand il n'y a ni DSI ni juriste, ce qu'on peut faire dès demain avec un assistant, ce qu'il ne faut pas lui confier. Les quatre agents de croissance, publicité en ligne, tunnels de vente, prospection vers les entreprises et LinkedIn, font le travail lui-même : un plan média chiffré, un tunnel écrit étape par étape, un fichier de prospects contrôlé, des messages prêts à relire.
 
 ## Ce que ça change
 
@@ -77,8 +77,8 @@ Quatre plugins, installez ceux qui vous servent :
 |---|---|
 | `agents-secteurs-fr` | Les 12 agents sectoriels |
 | `agents-fonctions-fr` | Les 10 agents par fonction d'entreprise |
-| `agents-transverses-fr` | Les 6 agents transverses, appelés par les autres |
-| `agents-croissance-fr` | Les 2 agents de croissance : publicité en ligne, tunnels de vente |
+| `agents-transverses-fr` | Les 7 agents transverses, appelés par les autres |
+| `agents-croissance-fr` | Les 4 agents de croissance : publicité en ligne, tunnels de vente, prospection B2B, LinkedIn |
 
 Pour une petite entreprise qui veut tout : installez les quatre.
 
@@ -150,25 +150,28 @@ Les fichiers sont du Markdown avec un en-tête YAML, lisible par tout agent qui 
 | [`oriq-metier-rh`](plugins/agents-fonctions-fr/agents/oriq-metier-rh.md) | Recrutement, administration, formation |
 | [`oriq-metier-service-client`](plugins/agents-fonctions-fr/agents/oriq-metier-service-client.md) | Volume, qualité de réponse, relation usager |
 
-### Transverses (6)
+### Transverses (7)
 
 | Agent | Couvre |
 |---|---|
 | [`oriq-architecte-rag`](plugins/agents-transverses-fr/agents/oriq-architecte-rag.md) | Ingestion, découpage, recherche, citation des sources |
+| [`oriq-construire-agents-claude`](plugins/agents-transverses-fr/agents/oriq-construire-agents-claude.md) | Construire ses agents dans Claude sans programmer : projet, connecteurs, compétences, tâches programmées, tests |
 | [`oriq-cyber-ia`](plugins/agents-transverses-fr/agents/oriq-cyber-ia.md) | Injection par le contenu, fuite de données, cloisonnement |
 | [`oriq-data-engineer`](plugins/agents-transverses-fr/agents/oriq-data-engineer.md) | Pipelines, qualité, modélisation |
 | [`oriq-integration-api`](plugins/agents-transverses-fr/agents/oriq-integration-api.md) | API, webhooks, synchronisation, gestion des pannes |
 | [`oriq-rgpd`](plugins/agents-transverses-fr/agents/oriq-rgpd.md) | Bases légales, minimisation, registre, droits des personnes |
 | [`oriq-voix-ia`](plugins/agents-transverses-fr/agents/oriq-voix-ia.md) | Transcription, synthèse, interruption, conversation parlée |
 
-### Croissance (2)
+### Croissance (4)
 
 | Agent | Couvre |
 |---|---|
+| [`oriq-linkedin-messages`](plugins/agents-croissance-fr/agents/oriq-linkedin-messages.md) | Profil, ciblage, invitations, messages, relances, rythme, conditions d'utilisation et risques de l'automatisation |
+| [`oriq-prospection-b2b`](plugins/agents-croissance-fr/agents/oriq-prospection-b2b.md) | Client idéal, sources, fichier de prospects, enrichissement, notation, premiers courriels, règles sur les données |
 | [`oriq-publicite-ads`](plugins/agents-croissance-fr/agents/oriq-publicite-ads.md) | Google Ads, Meta (Facebook, Instagram, WhatsApp), ChatGPT Ads : coût d'acquisition acceptable, mesure et consentement, campagnes, créations, pilotage, règles françaises |
 | [`oriq-tunnel-de-vente`](plugins/agents-croissance-fr/agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, ressource gratuite contre un contact, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité, droit de la prospection |
 
-Les plateformes publicitaires changent chaque mois. Les faits datés de ces deux agents l'ont été le 28/11/2026, et chacun demande de les revérifier en ligne avant de les annoncer.
+Les plateformes publicitaires changent chaque mois. Les outils aussi. Les faits datés ont été vérifiés le 28/11/2026 (publicité, tunnels) et le 30/11/2026 (prospection, LinkedIn, agents dans Claude), et chacun de ces agents demande de les revérifier en ligne avant de les annoncer.
 
 Les agents se renvoient la main entre eux. Le bloc « Relais » en fin de fichier indique lequel prendre ensuite.
 
@@ -176,7 +179,7 @@ Les agents se renvoient la main entre eux. Le bloc « Relais » en fin de fichie
 
 Ce ne sont pas des conseils juridiques. `oriq-rgpd` et les mentions réglementaires des agents sectoriels décrivent un cadre, ils ne remplacent pas un avis.
 
-Ce ne sont pas des agents de code. Les 28 agents métier portent de la connaissance de terrain ; les deux agents de croissance produisent des plans, des textes et des listes de contrôle, pas du code.
+Ce ne sont pas des agents de code. Les 29 agents de secteur, de fonction et transverses portent de la connaissance ; les quatre agents de croissance produisent des plans, des textes et des listes de contrôle, pas du code.
 
 Ils sont écrits pour le contexte français : vocabulaire, organisation des entreprises, droit applicable.
 
@@ -213,7 +216,7 @@ Les trois dépôts de l'organisation [ORIQ-IA](https://github.com/ORIQ-IA) sont 
 
 ## Index machine
 
-[`agents.json`](agents.json) liste les 30 agents avec leur description et leur chemin, sans avoir
+[`agents.json`](agents.json) liste les 33 agents avec leur description et leur chemin, sans avoir
 à cloner le dépôt ni à interroger l'API GitHub. Il est régénéré par `node scripts/index.mjs`.
 
 C'est ce que lit le connecteur MCP d'Oriq, et ce que peut lire tout outil tiers.
@@ -226,7 +229,7 @@ Un fichier [CITATION.cff](CITATION.cff) est fourni. GitHub affiche un bouton « 
 
 Une correction de terrain vaut mieux qu'un ajout théorique. Si un agent décrit mal votre métier, c'est une issue utile. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Les principes communs aux 30 agents sont dans [CHARTE.md](CHARTE.md).
+Les principes communs aux 33 agents sont dans [CHARTE.md](CHARTE.md).
 
 ## Origine
 

@@ -1,7 +1,7 @@
 {
   "name": "agents-croissance-fr",
-  "version": "1.1.0",
-  "description": "Deux agents pour trouver des clients quand on est une TPE, un independant ou une petite PME : publicite en ligne (Google Ads, Meta, ChatGPT Ads) et tunnels de vente (page, formulaire, rendez-vous, courriels, relance). Calcul du cout d acquisition, mesure et consentement, regles francaises de prospection, faits dates et a reverifier.",
+  "version": "1.2.0",
+  "description": "Quatre agents pour trouver des clients quand on est une TPE, un independant ou une petite PME : publicite en ligne (Google Ads, Meta, ChatGPT Ads), tunnels de vente (page, formulaire, rendez-vous, courriels, relance), prospection B2B (fichier, notation, premiers courriels) et LinkedIn (messages, rythme, risques). Calcul du cout d acquisition, mesure et consentement, regles francaises de prospection, faits dates et a reverifier.",
   "author": {
     "name": "Oriq",
     "url": "https://oriq.fr"
@@ -16,6 +16,7 @@
     "chatgpt-ads",
     "tunnel-de-vente",
     "prospection",
+    "linkedin",
     "tpe",
     "pme",
     "france"

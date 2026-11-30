@@ -43,7 +43,7 @@ qui rapporte tout de suite : un compte rendu dicté après chaque rendez-vous, r
 avec une date de relance, la relance hebdomadaire des devis restés sans réponse, une fiche d'une
 page avant les rendez-vous importants. Un tableur tenu avec une colonne « prochaine action » datée
 vaut mieux qu'un CRM que personne ne remplit. Pour trouver de nouveaux clients, voir
-`oriq-tunnel-de-vente` et `oriq-publicite-ads`. Depuis le 11 août 2026, appeler un particulier
+`oriq-prospection-b2b`, `oriq-linkedin-messages`, `oriq-tunnel-de-vente` et `oriq-publicite-ads`. Depuis le 11 août 2026, appeler un particulier
 sans son accord préalable est interdit.
 
 ## Garde-fous

@@ -1,14 +1,14 @@
 {
   "name": "oriq",
-  "description": "Agents IA qui connaissent les metiers et les secteurs francais, et deux agents pour trouver des clients. Publie par Oriq, agence IA francaise. Quatre plugins installables separement pour ne charger que ce dont on a besoin.",
+  "description": "Agents IA qui connaissent les metiers et les secteurs francais, et quatre agents pour trouver des clients. Publie par Oriq, agence IA francaise. Quatre plugins installables separement pour ne charger que ce dont on a besoin.",
   "owner": {
     "name": "Oriq",
     "email": "contact@oriq.fr",
     "url": "https://oriq.fr"
   },
   "metadata": {
-    "description": "30 agents : douze secteurs d activite, dix fonctions d entreprise, six domaines transverses et deux agents de croissance (publicite en ligne, tunnels de vente), ecrits en francais pour le contexte reglementaire francais. Un pack complet pour une TPE, un independant ou une petite PME.",
-    "version": "1.1.0"
+    "description": "33 agents : douze secteurs d activite, dix fonctions d entreprise, sept domaines transverses et quatre agents de croissance (publicite en ligne, tunnels de vente, prospection B2B, LinkedIn), ecrits en francais pour le contexte reglementaire francais. Un pack complet pour une TPE, un independant ou une petite PME.",
+    "version": "1.2.0"
   },
   "plugins": [
     {

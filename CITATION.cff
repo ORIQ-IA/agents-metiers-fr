@@ -12,9 +12,9 @@ cff-version: 1.2.0
 message: "Si vous utilisez ces agents, citez-les comme ci-dessous."
 title: "Agents metiers FR"
 abstract: >-
-  Collection de 30 agents d'intelligence artificielle documentant les metiers et
-  les secteurs d'activite francais, avec deux agents de croissance pour les TPE et
-  petites PME (publicite en ligne, tunnels de vente), destinee aux assistants de code et aux agents
+  Collection de 33 agents d'intelligence artificielle documentant les metiers et
+  les secteurs d'activite francais, avec quatre agents de croissance pour les TPE et
+  petites PME (publicite en ligne, tunnels de vente, prospection B2B, LinkedIn), destinee aux assistants de code et aux agents
   autonomes qui lisent la convention AGENTS.md, dont Claude Code, Cursor et Codex.
   Elle couvre douze secteurs (batiment et travaux publics, collectivites
   territoriales, expertise comptable, formation, immobilier, industrie, mutuelle et
@@ -22,15 +22,15 @@ abstract: >-
   et medico-social, services aux entreprises, transport et logistique), dix
   fonctions d'entreprise (achats, commercial, direction generale, systemes
   d'information, finance, juridique, marketing, production et exploitation,
-  ressources humaines, service client) et six domaines transverses (recherche
-  augmentee, cybersecurite de l'IA, ingenierie de la donnee, integration, RGPD,
+  ressources humaines, service client) et sept domaines transverses (recherche
+  augmentee, construction d'agents dans Claude, cybersecurite de l'IA, ingenierie de la donnee, integration, RGPD,
   interfaces vocales). Chaque agent decrit l'organisation reelle du metier, ses
   frictions, ce qui declenche une decision, ses contraintes reglementaires et
   deontologiques, les cas d'usage qui apportent un gain mesurable, et les erreurs a
   ne pas commettre. Ecrit en francais, pour le contexte reglementaire francais.
 type: software
-version: "1.1.0"
-date-released: "2026-11-28"
+version: "1.2.0"
+date-released: "2026-11-30"
 license: MIT
 url: "https://github.com/ORIQ-IA/agents-metiers-fr"
 repository-code: "https://github.com/ORIQ-IA/agents-metiers-fr"
