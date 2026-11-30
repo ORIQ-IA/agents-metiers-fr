@@ -1,6 +1,6 @@
 # Agents transverses FR
 
-Six agents transverses appelés par les agents sectoriels et fonctionnels. À installer en complément de l'un des deux autres plugins, dont ils complètent les renvois.
+Sept agents transverses appelés par les agents sectoriels et fonctionnels. À installer en complément de l'un des deux autres plugins, dont ils complètent les renvois.
 
 ## Installation
 
@@ -12,11 +12,12 @@ Six agents transverses appelés par les agents sectoriels et fonctionnels. À in
 Sans Claude Code, ouvrez le fichier d'un agent, copiez son contenu et collez-le au début
 d'une conversation avec votre assistant. Aucune installation nécessaire.
 
-## Les 6 agents
+## Les 7 agents
 
 | Agent | Couvre |
 |---|---|
 | [`oriq-architecte-rag`](agents/oriq-architecte-rag.md) | Systèmes de recherche augmentée |
+| [`oriq-construire-agents-claude`](agents/oriq-construire-agents-claude.md) | Construire ses agents dans Claude sans programmer |
 | [`oriq-cyber-ia`](agents/oriq-cyber-ia.md) | Cybersécurité appliquée à l'IA |
 | [`oriq-data-engineer`](agents/oriq-data-engineer.md) | Ingénierie de la donnée |
 | [`oriq-integration-api`](agents/oriq-integration-api.md) | Intégration et connecteurs |

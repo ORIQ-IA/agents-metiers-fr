@@ -39,11 +39,11 @@ for (const [, plugin, genre] of GROUPES) {
 
 const index = {
   nom: "Agents métiers FR",
-  version: "1.1.0",
+  version: "1.2.0",
   editeur: { nom: "Oriq", site: "https://oriq.fr", courriel: "contact@oriq.fr" },
   depot: "https://github.com/ORIQ-IA/agents-metiers-fr",
   licence: "MIT",
-  citation: "Oriq, agents métiers FR, version 1.1.0, https://github.com/ORIQ-IA/agents-metiers-fr",
+  citation: "Oriq, agents métiers FR, version 1.2.0, https://github.com/ORIQ-IA/agents-metiers-fr",
   total: agents.length,
   agents,
 };

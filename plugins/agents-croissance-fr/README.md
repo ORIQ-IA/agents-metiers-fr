@@ -1,6 +1,6 @@
 # Agents croissance FR
 
-Deux agents pour trouver des clients quand on est une TPE, un indépendant ou une petite PME. Ils livrent un plan média chiffré et un tunnel écrit étape par étape, avec les règles françaises de prospection.
+Quatre agents pour trouver des clients quand on est une TPE, un indépendant ou une petite PME. Ils livrent un plan média chiffré, un tunnel écrit étape par étape, un fichier de prospects contrôlé et des messages LinkedIn à relire, avec les règles françaises de prospection.
 
 ## Installation
 
@@ -12,15 +12,17 @@ Deux agents pour trouver des clients quand on est une TPE, un indépendant ou un
 Sans Claude Code, ouvrez le fichier d'un agent, copiez son contenu et collez-le au début
 d'une conversation avec votre assistant. Aucune installation nécessaire.
 
-## Les deux agents
+## Les quatre agents
 
 | Agent | Couvre |
 |---|---|
+| [`oriq-linkedin-messages`](agents/oriq-linkedin-messages.md) | LinkedIn : profil, ciblage, invitations, messages, rythme, risques de l'automatisation |
+| [`oriq-prospection-b2b`](agents/oriq-prospection-b2b.md) | Client idéal, sources, fichier, enrichissement, notation, premiers courriels, données personnelles |
 | [`oriq-publicite-ads`](agents/oriq-publicite-ads.md) | Google Ads, Meta (Facebook, Instagram, WhatsApp), ChatGPT Ads : calcul du coût d'acquisition, mesure, campagnes, créations, pilotage |
 | [`oriq-tunnel-de-vente`](agents/oriq-tunnel-de-vente.md) | Page d'atterrissage, ressource gratuite contre un contact, formulaire, rendez-vous, courriels, relance, paiement, délivrabilité |
 
-Les plateformes publicitaires changent chaque mois. Les faits datés de ces agents l'ont été le
-28/11/2026, et chaque agent demande de les revérifier en ligne avant de les annoncer.
+Les plateformes publicitaires changent chaque mois. Les outils aussi. Les faits datés ont été
+vérifiés le 28/11/2026 (publicité, tunnels) et le 30/11/2026 (prospection, LinkedIn), et chaque agent demande de les revérifier en ligne avant de les annoncer.
 
 ## Origine
 

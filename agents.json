@@ -1,6 +1,6 @@
 {
   "nom": "Agents métiers FR",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "editeur": {
     "nom": "Oriq",
     "site": "https://oriq.fr",
@@ -8,8 +8,8 @@
   },
   "depot": "https://github.com/ORIQ-IA/agents-metiers-fr",
   "licence": "MIT",
-  "citation": "Oriq, agents métiers FR, version 1.1.0, https://github.com/ORIQ-IA/agents-metiers-fr",
-  "total": 30,
+  "citation": "Oriq, agents métiers FR, version 1.2.0, https://github.com/ORIQ-IA/agents-metiers-fr",
+  "total": 33,
   "agents": [
     {
       "nom": "oriq-secteur-btp",
@@ -173,6 +173,13 @@
       "chemin": "plugins/agents-transverses-fr/agents/oriq-architecte-rag.md"
     },
     {
+      "nom": "oriq-construire-agents-claude",
+      "genre": "transverse",
+      "plugin": "agents-transverses-fr",
+      "description": "Construire ses propres agents dans Claude sans programmer, pour une TPE, un indépendant ou une petite PME : projet, instructions, fichiers, connecteurs, compétences, tâches programmées, niveaux d'autonomie, tests, sécurité et consommation. Utiliser pour concevoir, régler, réparer ou arrêter un agent dans l'application Claude.",
+      "chemin": "plugins/agents-transverses-fr/agents/oriq-construire-agents-claude.md"
+    },
+    {
       "nom": "oriq-cyber-ia",
       "genre": "transverse",
       "plugin": "agents-transverses-fr",
@@ -206,6 +213,20 @@
       "plugin": "agents-transverses-fr",
       "description": "Interfaces vocales : transcription, synthèse, interruption, correction et expérience de conversation parlée. Utiliser pour concevoir, corriger ou arbitrer une fonctionnalité vocale. Sert aussi à une petite structure : le minimum à mettre en place sans équipe technique.",
       "chemin": "plugins/agents-transverses-fr/agents/oriq-voix-ia.md"
+    },
+    {
+      "nom": "oriq-linkedin-messages",
+      "genre": "croissance",
+      "plugin": "agents-croissance-fr",
+      "description": "LinkedIn pour trouver des clients professionnels quand on est une TPE, un indépendant ou une petite PME : profil, ciblage, invitations, premiers messages, relances, volumes, réponses, mesure, conditions d'utilisation et risques de l'automatisation. Utiliser pour préparer, écrire, corriger ou auditer une prospection sur LinkedIn.",
+      "chemin": "plugins/agents-croissance-fr/agents/oriq-linkedin-messages.md"
+    },
+    {
+      "nom": "oriq-prospection-b2b",
+      "genre": "croissance",
+      "plugin": "agents-croissance-fr",
+      "description": "Prospection vers les entreprises pour une TPE, un indépendant ou une petite PME : client idéal, sources d'entreprises et de décideurs, constitution et enrichissement d'un fichier, dédoublonnage, notation, liste du jour, séquence de premiers courriels et règles françaises sur les données. Utiliser pour construire, nettoyer, noter ou auditer un fichier de prospects professionnels.",
+      "chemin": "plugins/agents-croissance-fr/agents/oriq-prospection-b2b.md"
     },
     {
       "nom": "oriq-publicite-ads",

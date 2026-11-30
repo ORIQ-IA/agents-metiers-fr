@@ -10,7 +10,7 @@
 # Usage :
 #   ./install.sh                 tous les agents
 #   ./install.sh secteurs        seulement les 12 agents sectoriels
-#   ./install.sh croissance      seulement les 2 agents de croissance (publicite, tunnels)
+#   ./install.sh croissance      seulement les 4 agents de croissance (publicite, tunnels, prospection, LinkedIn)
 #   ./install.sh fonctions transverses   plusieurs groupes
 #   FORCE=1 ./install.sh         ecrase les fichiers existants
 set -euo pipefail
