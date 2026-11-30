@@ -9,6 +9,5 @@
   "repository": "https://github.com/ORIQ-IA/agents-metiers-fr",
   "homepage": "https://github.com/ORIQ-IA/agents-metiers-fr/tree/main/plugins/agents-fonctions-fr",
   "license": "MIT",
-  "keywords": ["fonctions","entreprise","france","dsi","rh","finance","achats","direction"],
-  "agents": "./agents/"
+  "keywords": ["fonctions","entreprise","france","dsi","rh","finance","achats","direction"]
 }
