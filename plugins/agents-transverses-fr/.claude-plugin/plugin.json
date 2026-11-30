@@ -9,6 +9,5 @@
   "repository": "https://github.com/ORIQ-IA/agents-metiers-fr",
   "homepage": "https://github.com/ORIQ-IA/agents-metiers-fr/tree/main/plugins/agents-transverses-fr",
   "license": "MIT",
-  "keywords": ["rag","rgpd","cybersecurite","donnees","integration","voix","souverainete"],
-  "agents": "./agents/"
+  "keywords": ["rag","rgpd","cybersecurite","donnees","integration","voix","souverainete"]
 }

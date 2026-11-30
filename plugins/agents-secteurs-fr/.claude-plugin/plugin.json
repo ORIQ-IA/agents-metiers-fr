@@ -9,6 +9,5 @@
   "repository": "https://github.com/ORIQ-IA/agents-metiers-fr",
   "homepage": "https://github.com/ORIQ-IA/agents-metiers-fr/tree/main/plugins/agents-secteurs-fr",
   "license": "MIT",
-  "keywords": ["secteurs","france","metiers","conformite","cas-usage-ia","btp","sante","notariat","assurance"],
-  "agents": "./agents/"
+  "keywords": ["secteurs","france","metiers","conformite","cas-usage-ia","btp","sante","notariat","assurance"]
 }
